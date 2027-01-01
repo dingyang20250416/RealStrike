@@ -71,3 +71,6 @@ Keystores, provisioning files and `.env` files are git-ignored. Signing values a
 
 Playtested by the author on iPhone 13 and Android phones. Not yet tested at scale or with many device models; see
 `release/RELEASE.md` for what is still needed before a store release (store accounts, signing keystore, hosted privacy policy).
+
+
+<!-- ci trigger -->
