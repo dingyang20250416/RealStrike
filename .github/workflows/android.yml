@@ -52,10 +52,18 @@ jobs:
       - name: Build Android
         run: |
           set +e
-          xvfb-run -a "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor/unity" -batchmode -nographics -quit -projectPath "$PWD" -buildTarget Android -executeMethod RWS.EditorTools.BuildTools.BuildAndroid -logFile /tmp/unity.log
-          code=$?
-          echo "unity exit code: $code"
-          tail -n 500 /tmp/unity.log > build-log-tail.txt 2>/dev/null || true
+          {
+            echo "=== unity dir ==="
+            ls -la "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor" 2>&1 || true
+            echo "=== build start ==="
+            xvfb-run -a "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor/unity" -batchmode -nographics -quit -projectPath "$PWD" -buildTarget Android -executeMethod RWS.EditorTools.BuildTools.BuildAndroid -logFile /tmp/unity.log
+            code=$?
+            echo "unity exit code: $code"
+            echo "=== unity log ==="
+            tail -n 400 /tmp/unity.log 2>&1 || true
+            echo "=== outputs ==="
+            find Builds build -maxdepth 5 -type f 2>/dev/null | head -50
+          } > build-log-tail.txt 2>&1
           exit $code
 
       - name: Commit build log
