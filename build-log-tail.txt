@@ -1,29 +1,29 @@
 === unity dir ===
-total 403144
-drwxr-xr-x+  4 packer packer      4096 Jan  1 16:00 .
-drwxr-xr-x+  3 root   root        4096 Jan  1 16:00 ..
-drwxr-xr-x+  2 packer packer      4096 Jan  1 16:00 BugReporter
-drwxr-xr-x+ 16 packer packer      4096 Jan  1 15:58 Data
--rwxr-xr-x+  1 packer packer 123765416 Jan  1 16:00 Unity
--rwxr-xr-x+  1 packer packer  27961488 Jan  1 16:00 Unity_s.debug
--rwxr-xr-x+  1 packer packer    564176 Jan  1 16:00 etccompress.so
--rw-r--r--+  1 packer packer 211641976 Jan  1 16:00 libRL.so
--rwxr-xr-x+  1 packer packer    597408 Jan  1 16:00 libRadeonRays.so
--rwxr-xr-x+  1 packer packer    597408 Jan  1 16:00 libRadeonRays.so.2.0
--rwxr-xr-x+  1 packer packer   1095672 Jan  1 15:57 libcompress_bc7e.so
--rw-r--r--+  1 packer packer  17366264 Jan  1 16:00 libembree.so
--rw-r--r--+  1 packer packer   7368416 Jan  1 16:00 libfreeimage-3.18.0.so
--rwxr-xr-x+  1 packer packer   1775312 Jan  1 16:00 libispc_texcomp.so
--rwxrwxr-x+  1 packer packer    136880 Jan  1 16:00 libratify.so
--rwxrwxr-x+  1 packer packer     25832 Jan  1 16:00 libratify_s.debug
--rwxr-xr-x+  1 packer packer   7285360 Jan  1 16:00 libre2.so
--rwxr-xr-x+  1 packer packer   7285360 Jan  1 16:00 libre2.so.0
--rw-r--r--+  1 packer packer        20 Jan  1 16:00 libtbb.so
--rwxr-xr-x+  1 packer packer   2590528 Jan  1 16:00 libtbb.so.2
--rw-r--r--+  1 packer packer        26 Jan  1 16:00 libtbbmalloc.so
--rwxr-xr-x+  1 packer packer    879008 Jan  1 16:00 libtbbmalloc.so.2
--rwxr-xr-x+  1 packer packer   1693048 Jan  1 16:00 libumbraoptimizer64.so
--rwxr-xr-x+  1 packer packer    130096 Jan  1 16:00 s3tcompress.so
+total 403140
+drwxr-xr-x+  4 packer packer      4096 Jan  1 16:13 .
+drwxr-xr-x+  3 root   root        4096 Jan  1 16:13 ..
+drwxr-xr-x+  2 packer packer      4096 Jan  1 16:13 BugReporter
+drwxr-xr-x+ 16 packer packer      4096 Jan  1 16:11 Data
+-rwxr-xr-x+  1 packer packer 123765416 Jan  1 16:13 Unity
+-rwxr-xr-x+  1 packer packer  27961488 Jan  1 16:13 Unity_s.debug
+-rwxr-xr-x+  1 packer packer    564176 Jan  1 16:13 etccompress.so
+-rw-r--r--+  1 packer packer 211641976 Jan  1 16:13 libRL.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  1 16:13 libRadeonRays.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  1 16:13 libRadeonRays.so.2.0
+-rwxr-xr-x+  1 packer packer   1095672 Jan  1 16:10 libcompress_bc7e.so
+-rw-r--r--+  1 packer packer  17366264 Jan  1 16:13 libembree.so
+-rw-r--r--+  1 packer packer   7368416 Jan  1 16:13 libfreeimage-3.18.0.so
+-rwxr-xr-x+  1 packer packer   1775312 Jan  1 16:13 libispc_texcomp.so
+-rwxrwxr-x+  1 packer packer    136880 Jan  1 16:13 libratify.so
+-rwxrwxr-x+  1 packer packer     25832 Jan  1 16:13 libratify_s.debug
+-rwxr-xr-x+  1 packer packer   7285360 Jan  1 16:13 libre2.so
+-rwxr-xr-x+  1 packer packer   7285360 Jan  1 16:13 libre2.so.0
+-rw-r--r--+  1 packer packer        20 Jan  1 16:13 libtbb.so
+-rwxr-xr-x+  1 packer packer   2590528 Jan  1 16:13 libtbb.so.2
+-rw-r--r--+  1 packer packer        26 Jan  1 16:13 libtbbmalloc.so
+-rwxr-xr-x+  1 packer packer    879008 Jan  1 16:13 libtbbmalloc.so.2
+-rwxr-xr-x+  1 packer packer   1693048 Jan  1 16:13 libumbraoptimizer64.so
+-rwxr-xr-x+  1 packer packer    130096 Jan  1 16:13 s3tcompress.so
 === build start ===
 
 Aborting batchmode due to failure:
@@ -31,60 +31,6 @@ Scripts have compiler errors.
 
 unity exit code: 1
 === unity log ===
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Reflection.Metadata.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Runtime.CompilerServices.Unsafe.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Security.Cryptography.ProtectedData.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Text.Encodings.Web.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Text.Json.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/Bootstrap/Unity.Scripting.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AcceleratorClientModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AccessibilityModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AdaptivePerformanceModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AnimationWindowModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AssetComplianceModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.BuildAnalysisModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.BuildProfileModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.BurstModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ClothModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ContentLoadModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreBusinessMetricsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.DeviceSimulatorModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.DiagnosticsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.EditorToolbarModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.EmbreeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GenericRemoteModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphToolkitModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphViewModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphicsStateCollectionSerializerModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridAndSnapModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.HierarchyModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.JobsProfilerModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.LightingModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.LocalizationRuntimeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.MathematicsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.MediaModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.MultiplayerModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.Physics2DModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PhysicsCore2DModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PhysicsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PlayModeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PresetsUIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ProjectAuditorModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PropertiesModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.QuickInstallModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.QuickSearchModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SafeModeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneTemplateModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneViewModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderBuildSettingsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderCompilationModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderPreprocessorModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SketchUpModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SmartStringsModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteMaskModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteShapeModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.TerrainModule.dll"
@@ -107,21 +53,29 @@ unity exit code: 1
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.VideoModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.XRModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AIModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AMDModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AdaptivePerformanceModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AndroidJNIModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AnimationModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AssetBundleModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.BurstModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClothModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterInputModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterRendererModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ContentLoadModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.DSPGraphModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.DirectorModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.GIModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.GameCenterModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.GraphicsStateCollectionSerializerModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.GridModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.HierarchyCoreModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.HierarchyModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.HotReloadModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.IdentifiersModule.dll"
@@ -132,13 +86,18 @@ unity exit code: 1
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.InsightsModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.LocalizationModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.LocalizationRuntimeModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ManagedKernelModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.MarshallingModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.MathematicsModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.MetalFXModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.MultiplayerModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.NVIDIAModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ParticleSystemModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.Physics2DModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsBackendPhysXModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsCore2DModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.PropertiesModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.RenderAs2DModule.dll"
@@ -146,17 +105,25 @@ unity exit code: 1
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ScreenCaptureModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ScriptingModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ShaderVariantAnalyticsModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.SmartStringsModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteMaskModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.StreamingModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.SubsystemsModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TLSModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainPhysicsModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TetgenModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreFontEngineModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreTextEngineModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TilemapModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TimelineFoundationModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.U2DRuntimeModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UICommonModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIElementsModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UmbraModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsCommonModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll"
@@ -168,134 +135,146 @@ unity exit code: 1
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestTextureModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.VFXModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.VectorGraphicsModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.VehiclesModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.VideoModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.VirtualTexturingModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.WindModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.XRModule.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Core.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Data.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Drawing.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.IO.Compression.FileSystem.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Net.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Numerics.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Runtime.Serialization.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ServiceModel.Web.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Transactions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Web.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Windows.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Linq.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Serialization.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/mscorlib.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/Microsoft.Win32.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.AppContext.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Buffers.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Concurrent.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.NonGeneric.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Specialized.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.EventBasedAsync.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.TypeConverter.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Console.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Data.Common.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Contracts.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Debug.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.FileVersionInfo.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Process.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.StackTrace.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TextWriterTraceListener.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tools.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TraceSource.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tracing.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Drawing.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Dynamic.Runtime.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Calendars.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.ZipFile.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.DriveInfo.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Watcher.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.IsolatedStorage.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.MemoryMappedFiles.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Pipes.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.UnmanagedMemoryStream.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Expressions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Parallel.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Queryable.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Memory.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Http.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NameResolution.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NetworkInformation.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Ping.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Requests.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Security.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Sockets.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebHeaderCollection.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.Client.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Numerics.Vectors.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ObjectModel.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.DispatchProxy.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.ILGeneration.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.Lightweight.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Reader.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.ResourceManager.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Writer.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.CompilerServices.VisualC.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Handles.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.RuntimeInformation.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Numerics.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Formatters.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Json.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Xml.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Claims.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Algorithms.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Csp.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Encoding.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.X509Certificates.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Principal.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.SecureString.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.RegularExpressions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Overlapped.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Parallel.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Thread.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.ThreadPool.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Timer.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ValueTuple.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.ReaderWriter.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XDocument.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.XDocument.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlDocument.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlSerializer.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/ref/2.1.0/netstandard.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/Unity.Android.Gradle.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/Unity.Android.Types.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll"
 -r:"/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/Variations/il2cpp/Managed/UnityEngine.UnityDataModule.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/Microsoft.Win32.Primitives.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.AppContext.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Buffers.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Collections.Concurrent.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Collections.NonGeneric.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Collections.Specialized.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Collections.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ComponentModel.Annotations.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ComponentModel.EventBasedAsync.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ComponentModel.Primitives.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ComponentModel.TypeConverter.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ComponentModel.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Console.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Data.Common.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Diagnostics.Contracts.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Diagnostics.Debug.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Diagnostics.FileVersionInfo.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Diagnostics.Process.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Diagnostics.StackTrace.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Diagnostics.TextWriterTraceListener.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Diagnostics.Tools.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Diagnostics.TraceSource.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Drawing.Primitives.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Dynamic.Runtime.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Globalization.Calendars.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Globalization.Extensions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Globalization.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.Compression.ZipFile.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.FileSystem.DriveInfo.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.FileSystem.Primitives.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.FileSystem.Watcher.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.FileSystem.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.IsolatedStorage.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.MemoryMappedFiles.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.Pipes.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.UnmanagedMemoryStream.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.IO.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Linq.Expressions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Linq.Parallel.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Linq.Queryable.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Linq.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Memory.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.Http.Rtc.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.NameResolution.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.NetworkInformation.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.Ping.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.Primitives.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.Requests.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.Security.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.Sockets.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.WebHeaderCollection.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.WebSockets.Client.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Net.WebSockets.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ObjectModel.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Reflection.DispatchProxy.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Reflection.Emit.ILGeneration.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Reflection.Emit.Lightweight.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Reflection.Emit.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Reflection.Extensions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Reflection.Primitives.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Reflection.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Resources.Reader.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Resources.ResourceManager.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Resources.Writer.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.CompilerServices.VisualC.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.Extensions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.Handles.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.InteropServices.RuntimeInformation.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.InteropServices.WindowsRuntime.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.InteropServices.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.Numerics.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.Serialization.Formatters.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.Serialization.Json.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.Serialization.Primitives.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.Serialization.Xml.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Security.Claims.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Security.Cryptography.Algorithms.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Security.Cryptography.Csp.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Security.Cryptography.Encoding.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Security.Cryptography.Primitives.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Security.Cryptography.X509Certificates.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Security.Principal.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Security.SecureString.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ServiceModel.Duplex.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ServiceModel.Http.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ServiceModel.NetTcp.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ServiceModel.Primitives.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ServiceModel.Security.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Text.Encoding.Extensions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Text.Encoding.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Text.RegularExpressions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Threading.Overlapped.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Threading.Tasks.Extensions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Threading.Tasks.Parallel.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Threading.Tasks.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Threading.Thread.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Threading.ThreadPool.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Threading.Timer.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Threading.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.ValueTuple.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Xml.ReaderWriter.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Xml.XDocument.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Xml.XPath.XDocument.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Xml.XPath.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Xml.XmlDocument.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Xml.XmlSerializer.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/netstandard.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Microsoft.CSharp.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.ComponentModel.Composition.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Core.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Data.DataSetExtensions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Data.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Drawing.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.IO.Compression.FileSystem.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.IO.Compression.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Net.Http.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Numerics.Vectors.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Numerics.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Runtime.Serialization.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Transactions.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Xml.Linq.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.Xml.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.dll"
+-r:"/opt/unity/editors/6000.7.1f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/mscorlib.dll"
 -r:"Library/PackageCache/com.unity.ext.nunit@34629c509049/net472/unity-custom/nunit.framework.dll"
+-r:"Library/PackageCache/com.unity.ext.nunit@34629c509049/net472/unity-custom/nunit.framework.dll"
+-r:"Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/Unity.2D.Sprite.Editor.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/Unity.EditorCoroutines.Editor.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/Unity.InputSystem.ForUI.Editor.ref.dll"
@@ -327,10 +306,12 @@ unity exit code: 1
 -r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.Simulation.Editor.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.Simulation.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.SpatialTracking.ref.dll"
+-r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.TestRunner.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.UI.Analytics.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.UI.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.XR.LegacyInputHelpers.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEngine.SpatialTracking.ref.dll"
+-r:"Library/Bee/artifacts/1300b0aE.dag/UnityEngine.TestRunner.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEngine.UI.ref.dll"
 -r:"Library/Bee/artifacts/1300b0aE.dag/UnityEngine.XR.LegacyInputHelpers.ref.dll"
 -analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Logging.Generators.dll"
@@ -340,42 +321,10 @@ unity exit code: 1
 -analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
-"Assets/Scripts/Audio/SfxPlayer.cs"
-"Assets/Scripts/Camera/AimZoom.cs"
-"Assets/Scripts/Camera/CameraFrameGrabber.cs"
-"Assets/Scripts/Combat/DamageCalculator.cs"
-"Assets/Scripts/Combat/HitValidator.cs"
-"Assets/Scripts/Combat/PhoneMatcher.cs"
-"Assets/Scripts/Combat/PlayerState.cs"
-"Assets/Scripts/Combat/SharedFrame.cs"
-"Assets/Scripts/Combat/ShotController.cs"
-"Assets/Scripts/Combat/WeaponDefinition.cs"
-"Assets/Scripts/Game/GameBootstrap.cs"
-"Assets/Scripts/Game/PlayerTracker.cs"
-"Assets/Scripts/Net/BleTransport.cs"
-"Assets/Scripts/Net/INetTransport.cs"
-"Assets/Scripts/Net/LanAddress.cs"
-"Assets/Scripts/Net/LanTransport.cs"
-"Assets/Scripts/Net/LocalRoomHost.cs"
-"Assets/Scripts/Net/NetMessages.cs"
-"Assets/Scripts/Net/WebSocketTransport.cs"
-"Assets/Scripts/Pose/Appearance.cs"
-"Assets/Scripts/Pose/MediaPipePoseProvider.cs"
-"Assets/Scripts/Pose/MockPoseProvider.cs"
-"Assets/Scripts/Pose/PhoneDetector.cs"
-"Assets/Scripts/Pose/PhoneTypes.cs"
-"Assets/Scripts/Pose/PoseHitTester.cs"
-"Assets/Scripts/Pose/PoseTypes.cs"
-"Assets/Scripts/UI/DragSlot.cs"
-"Assets/Scripts/UI/Ds.cs"
-"Assets/Scripts/UI/GunArt.cs"
-"Assets/Scripts/UI/HoldButton.cs"
-"Assets/Scripts/UI/HudController.cs"
-"Assets/Scripts/UI/IconFactory.cs"
-"Assets/Scripts/UI/LetterSpacing.cs"
-"Assets/Scripts/UI/LobbyController.Design.cs"
-"Assets/Scripts/UI/LobbyController.cs"
-"Assets/Scripts/UI/ZoomSlider.cs"
+"Assets/Scripts/Editor/BuildTools.cs"
+"Assets/Scripts/Editor/IconBuilder.cs"
+"Assets/Scripts/Editor/MediaPipeDefineSetter.cs"
+"Assets/Scripts/Editor/UiPreview.cs"
 -langversion:9.0
 /unsafe+
 /deterministic
@@ -390,7 +339,7 @@ unity exit code: 1
 /nowarn:1702
 /utf8output
 /preferreduilang:en-US
-/additionalfile:"Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.UnityAdditionalFile.txt"
+/additionalfile:"Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.UnityAdditionalFile.txt"
 ##### Custom Environment Variables
 DOTNET_HOST_PATH=/opt/unity/editors/6000.7.1f1/Editor/Data/DotNetSdk/dotnet
 DOTNET_MULTILEVEL_LOOKUP=0
@@ -399,35 +348,86 @@ DOTNET_SYSTEM_GLOBALIZATION_USENLS=1
 ##### ExitCode
 1
 ##### Output
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,90): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(177,37): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,85): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(44,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(57,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-*** Tundra build failed (34.70 seconds), 584 items updated, 592 evaluated
-## Script Compilation Error for: Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll (+2 others)
-## CmdLine: "/opt/unity/editors/6000.7.1f1/Editor/Data/DotNetSdk/dotnet" exec "/opt/unity/editors/6000.7.1f1/Editor/Data/DotNetSdk/sdk/10.0.303/Roslyn/bincore/csc.dll" /nostdlib /noconfig /shared "@Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.rsp" "@Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.rsp2"
+Assets/Scripts/Editor/UiPreview.cs(38,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets/Scripts/Editor/UiPreview.cs(38,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets/Scripts/Editor/BuildTools.cs(248,13): warning CS0618: 'PlayerSettings.allowUnsafeCode' is obsolete: 'Unsafe code is always enabled; this setting no longer has any effect.'
+Assets/Scripts/Editor/UiPreview.cs(91,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets/Scripts/Editor/BuildTools.cs(251,52): warning CS0618: 'AndroidSdkVersions.AndroidApiLevel24' is obsolete: 'Minimum supported Android API level is 26 (Android 8.0). Please use AndroidApiLevel26 or higher. This warning will become an error on a next release.'
+Assets/Scripts/Editor/UiPreview.cs(91,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets/Scripts/Editor/BuildTools.cs(263,57): warning CS0618: 'XRGeneralSettings.k_SettingsKey' is obsolete: 'k_SettingsKey is deprecated in XR Plug-in Management 4.7. Use settingsKey instead.'
+Assets/Scripts/Editor/BuildTools.cs(268,53): warning CS0618: 'XRGeneralSettings.k_SettingsKey' is obsolete: 'k_SettingsKey is deprecated in XR Plug-in Management 4.7. Use settingsKey instead.'
+Assets/Scripts/Editor/UiPreview.cs(139,87): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets/Scripts/Editor/UiPreview.cs(139,35): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets/Scripts/Editor/BuildTools.cs(337,45): error CS0234: The type or namespace name 'Xcode' does not exist in the namespace 'UnityEditor.iOS' (are you missing an assembly reference?)
+Assets/Scripts/Editor/MediaPipeDefineSetter.cs(32,33): warning UAC0005: AppDomain.GetAssemblies() in Unity may return already unloaded assemblies and result in errors or leaks. Use Unity APIs instead, such as 'CurrentAssemblies.GetLoadedAssemblies()' or 'TypeCache.GetTypesDerivedFrom()'.
+Assets/Scripts/Editor/BuildTools.cs(82,33): warning UAC0005: AppDomain.GetAssemblies() in Unity may return already unloaded assemblies and result in errors or leaks. Use Unity APIs instead, such as 'CurrentAssemblies.GetLoadedAssemblies()' or 'TypeCache.GetTypesDerivedFrom()'.
+*** Tundra build failed (25.97 seconds), 588 items updated, 592 evaluated
+## Script Compilation Error for: Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+## CmdLine: "/opt/unity/editors/6000.7.1f1/Editor/Data/DotNetSdk/dotnet" exec "/opt/unity/editors/6000.7.1f1/Editor/Data/DotNetSdk/sdk/10.0.303/Roslyn/bincore/csc.dll" /nostdlib /noconfig /shared "@Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.rsp" "@Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.rsp2"
 ## Output:
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,90): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(177,37): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,85): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(44,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(57,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
+Assets/Scripts/Editor/UiPreview.cs(38,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets/Scripts/Editor/UiPreview.cs(38,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets/Scripts/Editor/BuildTools.cs(248,13): warning CS0618: 'PlayerSettings.allowUnsafeCode' is obsolete: 'Unsafe code is always enabled; this setting no longer has any effect.'
+Assets/Scripts/Editor/UiPreview.cs(91,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets/Scripts/Editor/BuildTools.cs(251,52): warning CS0618: 'AndroidSdkVersions.AndroidApiLevel24' is obsolete: 'Minimum supported Android API level is 26 (Android 8.0). Please use AndroidApiLevel26 or higher. This warning will become an error on a next release.'
+Assets/Scripts/Editor/UiPreview.cs(91,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets/Scripts/Editor/BuildTools.cs(263,57): warning CS0618: 'XRGeneralSettings.k_SettingsKey' is obsolete: 'k_SettingsKey is deprecated in XR Plug-in Management 4.7. Use settingsKey instead.'
+Assets/Scripts/Editor/BuildTools.cs(268,53): warning CS0618: 'XRGeneralSettings.k_SettingsKey' is obsolete: 'k_SettingsKey is deprecated in XR Plug-in Management 4.7. Use settingsKey instead.'
+Assets/Scripts/Editor/UiPreview.cs(139,87): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets/Scripts/Editor/UiPreview.cs(139,35): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets/Scripts/Editor/BuildTools.cs(337,45): error CS0234: The type or namespace name 'Xcode' does not exist in the namespace 'UnityEditor.iOS' (are you missing an assembly reference?)
+Assets/Scripts/Editor/MediaPipeDefineSetter.cs(32,33): warning UAC0005: AppDomain.GetAssemblies() in Unity may return already unloaded assemblies and result in errors or leaks. Use Unity APIs instead, such as 'CurrentAssemblies.GetLoadedAssemblies()' or 'TypeCache.GetTypesDerivedFrom()'.
+Assets/Scripts/Editor/BuildTools.cs(82,33): warning UAC0005: AppDomain.GetAssemblies() in Unity may return already unloaded assemblies and result in errors or leaks. Use Unity APIs instead, such as 'CurrentAssemblies.GetLoadedAssemblies()' or 'TypeCache.GetTypesDerivedFrom()'.
 
-Total cache size 11453344
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,90): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(177,37): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,85): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(44,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(57,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-AssetDatabase: script compilation time: 37.726795s
-Total cache size after purge 11453344, took 00:00:00.0318113
+Total cache size 11452748
+Total cache size after purge 11452748, took 00:00:00.0108423
+Assets/Scripts/Game/GameBootstrap.cs(233,23): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets/Scripts/Game/GameBootstrap.cs(255,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets/Scripts/Game/GameBootstrap.cs(257,28): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets/Scripts/Game/GameBootstrap.cs(577,50): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets/Scripts/UI/HudController.cs(1414,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets/Scripts/Net/BleTransport.cs(20,35): warning CS0067: The event 'BleTransport.ConnectionChanged' is never used
+Assets/Scripts/Net/BleTransport.cs(19,37): warning CS0067: The event 'BleTransport.Received' is never used
+Assets/Scripts/Game/GameBootstrap.cs(554,15): warning CS0414: The field 'GameBootstrap._smoothDt' is assigned but its value is never used
+Assets/Scripts/Game/GameBootstrap.cs(97,13): warning CS0414: The field 'GameBootstrap._createTries' is assigned but its value is never used
+Assets/Scripts/Combat/PlayerState.cs(8,18): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: InfiniteAmmo, InfiniteReserve.
+Assets/Scripts/Combat/PlayerState.cs(112,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/Combat/PlayerState.cs(114,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/Pose/Appearance.cs(25,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: _gr, _gg, _gb.
+Assets/Scripts/Pose/Appearance.cs(52,22): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/Pose/Appearance.cs(52,32): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/Pose/Appearance.cs(52,42): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/Combat/WeaponDefinition.cs(59,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: _byId.
+Assets/Scripts/Combat/WeaponDefinition.cs(61,59): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/LetterSpacing.cs(12,18): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Verts.
+Assets/Scripts/UI/LetterSpacing.cs(15,40): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/Ds.cs(12,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: _grotesk, _inter, _interBold, _mono, _sprites, _circle.
+Assets/Scripts/UI/Ds.cs(49,21): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/Ds.cs(49,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/Ds.cs(49,39): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/Ds.cs(49,51): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/Ds.cs(62,52): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/Ds.cs(79,23): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/GunArt.cs(7,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: _cache.
+Assets/Scripts/UI/GunArt.cs(9,49): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/IconFactory.cs(10,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: _rounded.
+Assets/Scripts/UI/IconFactory.cs(49,23): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/UI/LobbyController.Design.cs(13,26): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: PreviewSideInsets.
+Assets/Scripts/UI/LobbyController.Design.cs(247,32): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets/Scripts/Editor/UiPreview.cs(38,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets/Scripts/Editor/UiPreview.cs(38,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets/Scripts/Editor/BuildTools.cs(248,13): warning CS0618: 'PlayerSettings.allowUnsafeCode' is obsolete: 'Unsafe code is always enabled; this setting no longer has any effect.'
+Assets/Scripts/Editor/UiPreview.cs(91,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets/Scripts/Editor/BuildTools.cs(251,52): warning CS0618: 'AndroidSdkVersions.AndroidApiLevel24' is obsolete: 'Minimum supported Android API level is 26 (Android 8.0). Please use AndroidApiLevel26 or higher. This warning will become an error on a next release.'
+Assets/Scripts/Editor/UiPreview.cs(91,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets/Scripts/Editor/BuildTools.cs(263,57): warning CS0618: 'XRGeneralSettings.k_SettingsKey' is obsolete: 'k_SettingsKey is deprecated in XR Plug-in Management 4.7. Use settingsKey instead.'
+Assets/Scripts/Editor/BuildTools.cs(268,53): warning CS0618: 'XRGeneralSettings.k_SettingsKey' is obsolete: 'k_SettingsKey is deprecated in XR Plug-in Management 4.7. Use settingsKey instead.'
+Assets/Scripts/Editor/UiPreview.cs(139,87): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets/Scripts/Editor/UiPreview.cs(139,35): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets/Scripts/Editor/BuildTools.cs(337,45): error CS0234: The type or namespace name 'Xcode' does not exist in the namespace 'UnityEditor.iOS' (are you missing an assembly reference?)
+Assets/Scripts/Editor/MediaPipeDefineSetter.cs(32,33): warning UAC0005: AppDomain.GetAssemblies() in Unity may return already unloaded assemblies and result in errors or leaks. Use Unity APIs instead, such as 'CurrentAssemblies.GetLoadedAssemblies()' or 'TypeCache.GetTypesDerivedFrom()'.
+Assets/Scripts/Editor/BuildTools.cs(82,33): warning UAC0005: AppDomain.GetAssemblies() in Unity may return already unloaded assemblies and result in errors or leaks. Use Unity APIs instead, such as 'CurrentAssemblies.GetLoadedAssemblies()' or 'TypeCache.GetTypesDerivedFrom()'.
+AssetDatabase: script compilation time: 27.875003s
 Scripts have compiler errors.
 VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
 [ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 1
