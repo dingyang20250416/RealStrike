@@ -1,32 +1,138 @@
 === unity dir ===
 total 403140
-drwxr-xr-x+  4 packer packer      4096 Jan  1 15:37 .
-drwxr-xr-x+  3 root   root        4096 Jan  1 15:37 ..
-drwxr-xr-x+  2 packer packer      4096 Jan  1 15:37 BugReporter
-drwxr-xr-x+ 16 packer packer      4096 Jan  1 15:35 Data
--rwxr-xr-x+  1 packer packer 123765416 Jan  1 15:37 Unity
--rwxr-xr-x+  1 packer packer  27961488 Jan  1 15:37 Unity_s.debug
--rwxr-xr-x+  1 packer packer    564176 Jan  1 15:37 etccompress.so
--rw-r--r--+  1 packer packer 211641976 Jan  1 15:37 libRL.so
--rwxr-xr-x+  1 packer packer    597408 Jan  1 15:37 libRadeonRays.so
--rwxr-xr-x+  1 packer packer    597408 Jan  1 15:37 libRadeonRays.so.2.0
--rwxr-xr-x+  1 packer packer   1095672 Jan  1 15:34 libcompress_bc7e.so
--rw-r--r--+  1 packer packer  17366264 Jan  1 15:37 libembree.so
--rw-r--r--+  1 packer packer   7368416 Jan  1 15:37 libfreeimage-3.18.0.so
--rwxr-xr-x+  1 packer packer   1775312 Jan  1 15:37 libispc_texcomp.so
--rwxrwxr-x+  1 packer packer    136880 Jan  1 15:37 libratify.so
--rwxrwxr-x+  1 packer packer     25832 Jan  1 15:37 libratify_s.debug
--rwxr-xr-x+  1 packer packer   7285360 Jan  1 15:37 libre2.so
--rwxr-xr-x+  1 packer packer   7285360 Jan  1 15:37 libre2.so.0
--rw-r--r--+  1 packer packer        20 Jan  1 15:37 libtbb.so
--rwxr-xr-x+  1 packer packer   2590528 Jan  1 15:37 libtbb.so.2
--rw-r--r--+  1 packer packer        26 Jan  1 15:37 libtbbmalloc.so
--rwxr-xr-x+  1 packer packer    879008 Jan  1 15:37 libtbbmalloc.so.2
--rwxr-xr-x+  1 packer packer   1693048 Jan  1 15:37 libumbraoptimizer64.so
--rwxr-xr-x+  1 packer packer    130096 Jan  1 15:37 s3tcompress.so
+drwxr-xr-x+  4 packer packer      4096 Jan  1 15:47 .
+drwxr-xr-x+  3 root   root        4096 Jan  1 15:47 ..
+drwxr-xr-x+  2 packer packer      4096 Jan  1 15:47 BugReporter
+drwxr-xr-x+ 16 packer packer      4096 Jan  1 15:45 Data
+-rwxr-xr-x+  1 packer packer 123765416 Jan  1 15:47 Unity
+-rwxr-xr-x+  1 packer packer  27961488 Jan  1 15:47 Unity_s.debug
+-rwxr-xr-x+  1 packer packer    564176 Jan  1 15:47 etccompress.so
+-rw-r--r--+  1 packer packer 211641976 Jan  1 15:47 libRL.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  1 15:47 libRadeonRays.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  1 15:47 libRadeonRays.so.2.0
+-rwxr-xr-x+  1 packer packer   1095672 Jan  1 15:45 libcompress_bc7e.so
+-rw-r--r--+  1 packer packer  17366264 Jan  1 15:47 libembree.so
+-rw-r--r--+  1 packer packer   7368416 Jan  1 15:47 libfreeimage-3.18.0.so
+-rwxr-xr-x+  1 packer packer   1775312 Jan  1 15:47 libispc_texcomp.so
+-rwxrwxr-x+  1 packer packer    136880 Jan  1 15:47 libratify.so
+-rwxrwxr-x+  1 packer packer     25832 Jan  1 15:47 libratify_s.debug
+-rwxr-xr-x+  1 packer packer   7285360 Jan  1 15:47 libre2.so
+-rwxr-xr-x+  1 packer packer   7285360 Jan  1 15:47 libre2.so.0
+-rw-r--r--+  1 packer packer        20 Jan  1 15:47 libtbb.so
+-rwxr-xr-x+  1 packer packer   2590528 Jan  1 15:47 libtbb.so.2
+-rw-r--r--+  1 packer packer        26 Jan  1 15:47 libtbbmalloc.so
+-rwxr-xr-x+  1 packer packer    879008 Jan  1 15:47 libtbbmalloc.so.2
+-rwxr-xr-x+  1 packer packer   1693048 Jan  1 15:47 libumbraoptimizer64.so
+-rwxr-xr-x+  1 packer packer    130096 Jan  1 15:47 s3tcompress.so
 === build start ===
-/usr/bin/xvfb-run: 200: /opt/unity/editors/6000.7.1f1/Editor/unity: not found
-unity exit code: 127
+unity exit code: 198
 === unity log ===
-tail: cannot open '/tmp/unity.log' for reading: No such file or directory
+Unity Editor version:    6000.7.1f1 (d6f3d73be958)
+Branch:                  6000.7/respin/6000.7.1f1-618ebe43abe6
+Build type:              Release
+IsHeadless:              NO
+Batch mode:              YES
+System name:             Linux
+Distro version:          #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026
+Kernel version:          7.0.0-1024-azure
+Architecture:            x86_64
+Available memory:        15983 MB
+Date:                    2027-01-01T15:51:00Z
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 3303)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 3305)
+VBCSCompiler prewarm took 16.83 ms
+Initialize udev device monitor.
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-runner doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 3307)
+CreateDirectory '/home/runner/.cache/unity3d' failed:  (current dir: /home/runner/work/RealStrike/RealStrike)
+
+COMMAND LINE ARGUMENTS:
+/opt/unity/editors/6000.7.1f1/Editor/Unity
+-batchmode
+-nographics
+-quit
+-projectPath
+/home/runner/work/RealStrike/RealStrike
+-buildTarget
+Android
+-executeMethod
+RWS.EditorTools.BuildTools.BuildAndroid
+-logFile
+/tmp/unity.log
+Successfully changed project path to: /home/runner/work/RealStrike/RealStrike
+/home/runner/work/RealStrike/RealStrike
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [140013693602816]  Target information:
+
+Player connection [140013693602816]  * "[IP] 10.1.0.152 [Port] 55504 [Flags] 2 [Guid] 661465116 [EditorId] 661465116 [Version] 1048832 [Id] LinuxEditor(16,10.1.0.152) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [140013693602816]  * "[IP] 172.17.0.1 [Port] 55504 [Flags] 2 [Guid] 661465116 [EditorId] 661465116 [Version] 1048832 [Id] LinuxEditor(16,10.1.0.152) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [140013693602816] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [140013693602816] Host joined alternative multi-casting on [225.0.0.222:34997]...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-runner" at "2027-01-01T15:51:00.744592Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              1b76e1c9a31645da85cdf4b134a5eaa7
+  Correlation Id:          e3be001641be307e79cf679a853ceb07
+  External correlation Id: 1682654769934046969
+  Machine Id:              gDWVJcFLzhI1m4Nju+OlMYr8osA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-runner" (connect: 0.12s, validation: 0.04s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-runner-notifications" at "2027-01-01T15:51:00.789279Z"
+[Licensing::Module] Connected to LicensingClient (PId: 3307, launch time: 0.00, total connection time: 0.16s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Successfully updated license, isAsync: False, time: 0.03
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Module] Error: 'com.unity.editor.headless' was not found.
+[Licensing::Module] Licensing Background thread has ended after 0.20s
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+No valid Unity Editor license found. Please activate your license.
+VBCSCompilerPreWarmer: waiting for the pre-warm compile (dotnet PID 3305) before stopping VBCSCompiler
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 198
 === outputs ===
