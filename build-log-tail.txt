@@ -1,0 +1,32 @@
+=== unity dir ===
+total 403140
+drwxr-xr-x+  4 packer packer      4096 Jan  1 15:37 .
+drwxr-xr-x+  3 root   root        4096 Jan  1 15:37 ..
+drwxr-xr-x+  2 packer packer      4096 Jan  1 15:37 BugReporter
+drwxr-xr-x+ 16 packer packer      4096 Jan  1 15:35 Data
+-rwxr-xr-x+  1 packer packer 123765416 Jan  1 15:37 Unity
+-rwxr-xr-x+  1 packer packer  27961488 Jan  1 15:37 Unity_s.debug
+-rwxr-xr-x+  1 packer packer    564176 Jan  1 15:37 etccompress.so
+-rw-r--r--+  1 packer packer 211641976 Jan  1 15:37 libRL.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  1 15:37 libRadeonRays.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  1 15:37 libRadeonRays.so.2.0
+-rwxr-xr-x+  1 packer packer   1095672 Jan  1 15:34 libcompress_bc7e.so
+-rw-r--r--+  1 packer packer  17366264 Jan  1 15:37 libembree.so
+-rw-r--r--+  1 packer packer   7368416 Jan  1 15:37 libfreeimage-3.18.0.so
+-rwxr-xr-x+  1 packer packer   1775312 Jan  1 15:37 libispc_texcomp.so
+-rwxrwxr-x+  1 packer packer    136880 Jan  1 15:37 libratify.so
+-rwxrwxr-x+  1 packer packer     25832 Jan  1 15:37 libratify_s.debug
+-rwxr-xr-x+  1 packer packer   7285360 Jan  1 15:37 libre2.so
+-rwxr-xr-x+  1 packer packer   7285360 Jan  1 15:37 libre2.so.0
+-rw-r--r--+  1 packer packer        20 Jan  1 15:37 libtbb.so
+-rwxr-xr-x+  1 packer packer   2590528 Jan  1 15:37 libtbb.so.2
+-rw-r--r--+  1 packer packer        26 Jan  1 15:37 libtbbmalloc.so
+-rwxr-xr-x+  1 packer packer    879008 Jan  1 15:37 libtbbmalloc.so.2
+-rwxr-xr-x+  1 packer packer   1693048 Jan  1 15:37 libumbraoptimizer64.so
+-rwxr-xr-x+  1 packer packer    130096 Jan  1 15:37 s3tcompress.so
+=== build start ===
+/usr/bin/xvfb-run: 200: /opt/unity/editors/6000.7.1f1/Editor/unity: not found
+unity exit code: 127
+=== unity log ===
+tail: cannot open '/tmp/unity.log' for reading: No such file or directory
+=== outputs ===
