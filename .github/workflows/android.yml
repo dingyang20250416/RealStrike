@@ -60,6 +60,11 @@ jobs:
           fi
           ls -la "$HOME/.local/share/unity3d/Unity/" || true
 
+      - name: Strip MediaPipe define (plugin not bundled)
+        run: |
+          sed -i 's/RWS_MEDIAPIPE;//g; s/RWS_MEDIAPIPE//g' ProjectSettings/ProjectSettings.asset
+          grep -n -A4 'scriptingDefineSymbols' ProjectSettings/ProjectSettings.asset | head -12
+
       - name: Build Android
         run: |
           set +e
