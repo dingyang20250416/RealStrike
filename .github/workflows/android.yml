@@ -50,8 +50,6 @@ jobs:
         run: |
           mkdir -p "$HOME/.local/share/unity3d/Unity"
           printf '%s' "$UNITY_LICENSE" > "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"
-          echo "--- licensing files ---"
-          find "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor" -iname '*Licensing*' | head -30
           LC=$(find "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor" -type f -name 'Unity.Licensing.Client' | head -1)
           echo "LC=$LC"
           if [ -n "$LC" ]; then
@@ -64,6 +62,26 @@ jobs:
         run: |
           sed -i 's/RWS_MEDIAPIPE;//g; s/RWS_MEDIAPIPE//g' ProjectSettings/ProjectSettings.asset
           grep -n -A4 'scriptingDefineSymbols' ProjectSettings/ProjectSettings.asset | head -12
+
+      - name: Patch iOS-only post-process code
+        run: |
+          python3 - <<'PY'
+          p = 'Assets/Scripts/Editor/BuildTools.cs'
+          s = open(p, encoding='utf-8').read()
+          marker = '        /// <summary>Adds the local-network permission'
+          i = s.index(marker)
+          end_marker = '        }
+    }
+}
+#endif'
+          j = s.index(end_marker, i) + len('        }
+')
+          s = s[:i] + '#if UNITY_IOS
+' + s[i:j] + '#endif
+' + s[j:]
+          open(p, 'w', encoding='utf-8').write(s)
+          print('patched BuildTools.cs')
+          PY
 
       - name: Build Android
         run: |
