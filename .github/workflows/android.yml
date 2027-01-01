@@ -15,7 +15,7 @@ jobs:
   build-android:
     name: Build Android APK
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -31,22 +31,14 @@ jobs:
           sudo apt-get install -y --no-install-recommends xvfb libgdiplus libglu1-mesa libxi6 libxrender1 libxtst6 libgtk-3-0 libcups2 libnss3 libasound2t64 libgbm1 libcurl4 zip unzip p7zip-full
           sudo ldconfig
 
-      - name: Download Unity Editor
+      - name: Install Unity Editor via Unity Hub CLI
         run: |
-          mkdir -p "$UNITY_DIR"
-          curl -fL --retry 3 -o /tmp/unity.tar.xz "https://download.unity3d.com/download_unity/${{ env.UNITY_CHANGESET }}/LinuxEditorInstaller/Unity-${{ env.UNITY_VERSION }}.tar.xz"
-          tar -xf /tmp/unity.tar.xz -C "$UNITY_DIR"
-          rm -f /tmp/unity.tar.xz
-          ls "$UNITY_DIR"
-
-      - name: Download Android Build Support
-        run: |
-          U1="https://download.unity3d.com/download_unity/${{ env.UNITY_CHANGESET }}/LinuxEditorTargetInstaller/UnitySetup-Android-Support-for-Editor-${{ env.UNITY_VERSION }}.tar.xz"
-          U2="https://download.unity3d.com/download_unity/${{ env.UNITY_CHANGESET }}/TargetSupportInstaller/UnitySetup-Android-Support-for-Editor-${{ env.UNITY_VERSION }}.tar.xz"
-          curl -fL --retry 3 -o /tmp/android.tar.xz "$U1" || curl -fL --retry 3 -o /tmp/android.tar.xz "$U2"
-          tar -xf /tmp/android.tar.xz -C "$UNITY_DIR"
-          rm -f /tmp/android.tar.xz
-          ls "$UNITY_DIR/Editor/Data/PlaybackEngines"
+          sudo mkdir -p "$UNITY_DIR"
+          sudo chmod 777 "$UNITY_DIR"
+          docker run --rm -v "$UNITY_DIR:/opt/unity" unityci/hub:latest unity-hub install --version "${{ env.UNITY_VERSION }}" --changeset "${{ env.UNITY_CHANGESET }}"
+          docker run --rm -v "$UNITY_DIR:/opt/unity" unityci/hub:latest unity-hub install-modules --version "${{ env.UNITY_VERSION }}" --module android --childModules
+          sudo chmod -R a+rX "$UNITY_DIR"
+          ls "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor"
 
       - name: Activate license
         env:
@@ -54,11 +46,10 @@ jobs:
         run: |
           mkdir -p "$HOME/.local/share/unity3d/Unity"
           printf '%s' "$UNITY_LICENSE" > "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"
-          ls -l "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"
 
       - name: Build Android
         run: |
-          xvfb-run -a "$UNITY_DIR/Editor/unity" -batchmode -nographics -quit -projectPath "$PWD" -buildTarget Android -executeMethod RWS.EditorTools.BuildTools.BuildAndroid -logFile -
+          xvfb-run -a "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor/unity" -batchmode -nographics -quit -projectPath "$PWD" -buildTarget Android -executeMethod RWS.EditorTools.BuildTools.BuildAndroid -logFile -
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
