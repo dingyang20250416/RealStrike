@@ -7,36 +7,64 @@ on:
 
 env:
   RWS_SOLO: "1"
+  UNITY_VERSION: 6000.7.1f1
+  UNITY_CHANGESET: d6f3d73be958
+  UNITY_DIR: /opt/unity
 
 jobs:
   build-android:
     name: Build Android APK
     runs-on: ubuntu-latest
+    timeout-minutes: 150
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Cache Library
-        uses: actions/cache@v4
-        with:
-          path: Library
-          key: Library-Android-${{ hashFiles('ProjectSettings/ProjectVersion.txt') }}
-          restore-keys: |
-            Library-Android-
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/share/boost /opt/hostedtoolcache/CodeQL 2>/dev/null || true
+          df -h
 
-      - name: Build with Unity
-        uses: game-ci/unity-builder@v4
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends xvfb libgdiplus libglu1-mesa libxi6 libxrender1 libxtst6 libgtk-3-0 libcups2 libnss3 libasound2t64 libgbm1 libcurl4 zip unzip p7zip-full
+          sudo ldconfig
+
+      - name: Download Unity Editor
+        run: |
+          mkdir -p "$UNITY_DIR"
+          curl -fL --retry 3 -o /tmp/unity.tar.xz "https://download.unity3d.com/download_unity/${{ env.UNITY_CHANGESET }}/LinuxEditorInstaller/Unity-${{ env.UNITY_VERSION }}.tar.xz"
+          tar -xf /tmp/unity.tar.xz -C "$UNITY_DIR"
+          rm -f /tmp/unity.tar.xz
+          ls "$UNITY_DIR"
+
+      - name: Download Android Build Support
+        run: |
+          U1="https://download.unity3d.com/download_unity/${{ env.UNITY_CHANGESET }}/LinuxEditorTargetInstaller/UnitySetup-Android-Support-for-Editor-${{ env.UNITY_VERSION }}.tar.xz"
+          U2="https://download.unity3d.com/download_unity/${{ env.UNITY_CHANGESET }}/TargetSupportInstaller/UnitySetup-Android-Support-for-Editor-${{ env.UNITY_VERSION }}.tar.xz"
+          curl -fL --retry 3 -o /tmp/android.tar.xz "$U1" || curl -fL --retry 3 -o /tmp/android.tar.xz "$U2"
+          tar -xf /tmp/android.tar.xz -C "$UNITY_DIR"
+          rm -f /tmp/android.tar.xz
+          ls "$UNITY_DIR/Editor/Data/PlaybackEngines"
+
+      - name: Activate license
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
-          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
-          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
-        with:
-          unityVersion: 6000.7.1f1
-          targetPlatform: Android
-          buildMethod: RWS.EditorTools.BuildTools.BuildAndroid
+        run: |
+          mkdir -p "$HOME/.local/share/unity3d/Unity"
+          printf '%s' "$UNITY_LICENSE" > "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"
+          ls -l "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"
+
+      - name: Build Android
+        run: |
+          xvfb-run -a "$UNITY_DIR/Editor/unity" -batchmode -nographics -quit -projectPath "$PWD" -buildTarget Android -executeMethod RWS.EditorTools.BuildTools.BuildAndroid -logFile -
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: RealStrike-Android
-          path: build
+          path: |
+            build
+            Builds
