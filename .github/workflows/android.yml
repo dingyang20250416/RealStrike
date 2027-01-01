@@ -66,16 +66,14 @@ jobs:
       - name: Patch iOS-only post-process code
         run: |
           python3 - <<'PY'
+          NL = chr(10)
           p = 'Assets/Scripts/Editor/BuildTools.cs'
           s = open(p, encoding='utf-8').read()
           marker = '        /// <summary>Adds the local-network permission'
           i = s.index(marker)
-          end_marker = '        }\n    }\n}\n#endif'
-          j = s.index(end_marker, i) + len('        }
-')
-          s = s[:i] + '#if UNITY_IOS
-' + s[i:j] + '#endif
-' + s[j:]
+          end_marker = '        }' + NL + '    }' + NL + '}' + NL + '#endif'
+          j = s.index(end_marker, i) + len('        }' + NL)
+          s = s[:i] + '#if UNITY_IOS' + NL + s[i:j] + '#endif' + NL + s[j:]
           open(p, 'w', encoding='utf-8').write(s)
           print('patched BuildTools.cs')
           PY
