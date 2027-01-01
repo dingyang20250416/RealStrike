@@ -44,10 +44,21 @@ jobs:
 
       - name: Activate license
         env:
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
         run: |
           mkdir -p "$HOME/.local/share/unity3d/Unity"
           printf '%s' "$UNITY_LICENSE" > "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"
+          echo "--- licensing files ---"
+          find "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor" -iname '*Licensing*' | head -30
+          LC=$(find "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor" -type f -name 'Unity.Licensing.Client' | head -1)
+          echo "LC=$LC"
+          if [ -n "$LC" ]; then
+            chmod +x "$LC" || true
+            "$LC" --activate-ulf --username "$UNITY_EMAIL" --password "$UNITY_PASSWORD" 2>&1 | tail -20 || true
+          fi
+          ls -la "$HOME/.local/share/unity3d/Unity/" || true
 
       - name: Build Android
         run: |
