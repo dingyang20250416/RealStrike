@@ -16,6 +16,8 @@ jobs:
     name: Build Android APK
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    permissions:
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -49,7 +51,21 @@ jobs:
 
       - name: Build Android
         run: |
-          xvfb-run -a "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor/unity" -batchmode -nographics -quit -projectPath "$PWD" -buildTarget Android -executeMethod RWS.EditorTools.BuildTools.BuildAndroid -logFile -
+          set +e
+          xvfb-run -a "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor/unity" -batchmode -nographics -quit -projectPath "$PWD" -buildTarget Android -executeMethod RWS.EditorTools.BuildTools.BuildAndroid -logFile /tmp/unity.log
+          code=$?
+          echo "unity exit code: $code"
+          tail -n 500 /tmp/unity.log > build-log-tail.txt 2>/dev/null || true
+          exit $code
+
+      - name: Commit build log
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add build-log-tail.txt || true
+          git commit -m "build log" || true
+          git push || true
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
