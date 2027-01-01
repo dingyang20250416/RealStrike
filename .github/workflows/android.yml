@@ -56,7 +56,7 @@ jobs:
             echo "=== unity dir ==="
             ls -la "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor" 2>&1 || true
             echo "=== build start ==="
-            xvfb-run -a "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor/unity" -batchmode -nographics -quit -projectPath "$PWD" -buildTarget Android -executeMethod RWS.EditorTools.BuildTools.BuildAndroid -logFile /tmp/unity.log
+            xvfb-run -a "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor/Unity" -batchmode -nographics -quit -projectPath "$PWD" -buildTarget Android -executeMethod RWS.EditorTools.BuildTools.BuildAndroid -logFile /tmp/unity.log
             code=$?
             echo "unity exit code: $code"
             echo "=== unity log ==="
