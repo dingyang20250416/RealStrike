@@ -1,32 +1,33 @@
 === unity dir ===
-total 403140
-drwxr-xr-x+  4 packer packer      4096 Jan  2 13:32 .
-drwxr-xr-x+  3 root   root        4096 Jan  2 13:32 ..
-drwxr-xr-x+  2 packer packer      4096 Jan  2 13:32 BugReporter
-drwxr-xr-x+ 16 packer packer      4096 Jan  2 13:30 Data
--rwxr-xr-x+  1 packer packer 123765416 Jan  2 13:32 Unity
--rwxr-xr-x+  1 packer packer  27961488 Jan  2 13:32 Unity_s.debug
--rwxr-xr-x+  1 packer packer    564176 Jan  2 13:32 etccompress.so
--rw-r--r--+  1 packer packer 211641976 Jan  2 13:32 libRL.so
--rwxr-xr-x+  1 packer packer    597408 Jan  2 13:32 libRadeonRays.so
--rwxr-xr-x+  1 packer packer    597408 Jan  2 13:32 libRadeonRays.so.2.0
--rwxr-xr-x+  1 packer packer   1095672 Jan  2 13:29 libcompress_bc7e.so
--rw-r--r--+  1 packer packer  17366264 Jan  2 13:32 libembree.so
--rw-r--r--+  1 packer packer   7368416 Jan  2 13:32 libfreeimage-3.18.0.so
--rwxr-xr-x+  1 packer packer   1775312 Jan  2 13:32 libispc_texcomp.so
--rwxrwxr-x+  1 packer packer    136880 Jan  2 13:32 libratify.so
--rwxrwxr-x+  1 packer packer     25832 Jan  2 13:32 libratify_s.debug
--rwxr-xr-x+  1 packer packer   7285360 Jan  2 13:32 libre2.so
--rwxr-xr-x+  1 packer packer   7285360 Jan  2 13:32 libre2.so.0
--rw-r--r--+  1 packer packer        20 Jan  2 13:32 libtbb.so
--rwxr-xr-x+  1 packer packer   2590528 Jan  2 13:32 libtbb.so.2
--rw-r--r--+  1 packer packer        26 Jan  2 13:32 libtbbmalloc.so
--rwxr-xr-x+  1 packer packer    879008 Jan  2 13:32 libtbbmalloc.so.2
--rwxr-xr-x+  1 packer packer   1693048 Jan  2 13:32 libumbraoptimizer64.so
--rwxr-xr-x+  1 packer packer    130096 Jan  2 13:32 s3tcompress.so
+total 403144
+drwxr-xr-x+  4 packer packer      4096 Jan  2 14:44 .
+drwxr-xr-x+  3 root   root        4096 Jan  2 14:44 ..
+drwxr-xr-x+  2 packer packer      4096 Jan  2 14:44 BugReporter
+drwxr-xr-x+ 16 packer packer      4096 Jan  2 14:42 Data
+-rwxr-xr-x+  1 packer packer 123765416 Jan  2 14:44 Unity
+-rwxr-xr-x+  1 packer packer  27961488 Jan  2 14:44 Unity_s.debug
+-rwxr-xr-x+  1 packer packer    564176 Jan  2 14:44 etccompress.so
+-rw-r--r--+  1 packer packer 211641976 Jan  2 14:44 libRL.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  2 14:44 libRadeonRays.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  2 14:44 libRadeonRays.so.2.0
+-rwxr-xr-x+  1 packer packer   1095672 Jan  2 14:41 libcompress_bc7e.so
+-rw-r--r--+  1 packer packer  17366264 Jan  2 14:44 libembree.so
+-rw-r--r--+  1 packer packer   7368416 Jan  2 14:44 libfreeimage-3.18.0.so
+-rwxr-xr-x+  1 packer packer   1775312 Jan  2 14:44 libispc_texcomp.so
+-rwxrwxr-x+  1 packer packer    136880 Jan  2 14:44 libratify.so
+-rwxrwxr-x+  1 packer packer     25832 Jan  2 14:44 libratify_s.debug
+-rwxr-xr-x+  1 packer packer   7285360 Jan  2 14:44 libre2.so
+-rwxr-xr-x+  1 packer packer   7285360 Jan  2 14:44 libre2.so.0
+-rw-r--r--+  1 packer packer        20 Jan  2 14:44 libtbb.so
+-rwxr-xr-x+  1 packer packer   2590528 Jan  2 14:44 libtbb.so.2
+-rw-r--r--+  1 packer packer        26 Jan  2 14:44 libtbbmalloc.so
+-rwxr-xr-x+  1 packer packer    879008 Jan  2 14:44 libtbbmalloc.so.2
+-rwxr-xr-x+  1 packer packer   1693048 Jan  2 14:44 libumbraoptimizer64.so
+-rwxr-xr-x+  1 packer packer    130096 Jan  2 14:44 s3tcompress.so
 === build start ===
 unity exit code: 0
 === unity log ===
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Modules/FaceDetection/FaceDetection.cs
  0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Gpu/CopyCalculator.cs
  0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/StreamHandler.cs
  0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/StatusHandler.cs
@@ -357,25 +358,25 @@ unity exit code: 0
 -------------------------------------------------------------------------------
 Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 45 unused Assets / (0.9 MB). Loaded Objects now: 3826.
-Memory consumption went from 231.8 MB to 230.9 MB.
-Total: 17.737301 ms (FindLiveObjects: 0.309909 ms CreateObjectMapping: 0.099306 ms MarkObjects: 16.810580 ms  DeleteObjects: 0.322923 ms)
+Memory consumption went from 232.5 MB to 231.6 MB.
+Total: 16.326056 ms (FindLiveObjects: 0.353850 ms CreateObjectMapping: 0.088141 ms MarkObjects: 15.394159 ms  DeleteObjects: 0.301783 ms)
 
 Build Finished, Result: Success.
 Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            32.124 ms
-	Integration:            11.486 ms
-	Integration of assets:  0.029 ms
-	Thread Wait Time:       0.001 ms
-	Total Operation Time:   43.640 ms
+	Deserialize:            120.676 ms
+	Integration:            11.035 ms
+	Integration of assets:  0.103 ms
+	Thread Wait Time:       -0.054 ms
+	Total Operation Time:   131.759 ms
 Unloading 0 unused Assets / (0 B). Loaded Objects now: 3833.
-Memory consumption went from 227.9 MB to 227.9 MB.
-Total: 15.659563 ms (FindLiveObjects: 0.319937 ms CreateObjectMapping: 0.111639 ms MarkObjects: 15.005001 ms  DeleteObjects: 0.013175 ms)
+Memory consumption went from 228.6 MB to 228.6 MB.
+Total: 14.021395 ms (FindLiveObjects: 0.392130 ms CreateObjectMapping: 0.110538 ms MarkObjects: 13.334933 ms  DeleteObjects: 0.013302 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
-##utp:{"success":true,"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1798897650838,"processId":3970,"steps":[{"description":"Call PrepareForBuild callbacks","duration":1},{"description":"Call internal build started callbacks","duration":0},{"description":"Preprocess Player","duration":1660},{"description":"Save scenes before build","duration":1},{"description":"Prepare For Build","duration":2927},{"description":"ProducePlayerScriptAssemblies","duration":18073},{"description":"Verify Build setup","duration":48},{"description":"Prepare assets for target platform","duration":0},{"description":"Prepare splash screen","duration":2305},{"description":"Build scripts DLLs","duration":16},{"description":"Building scenes","duration":75},{"description":"Build GlobalGameManagers file","duration":209},{"description":"Writing asset files","duration":4205},{"description":"Building Resources/unity_builtin_extra","duration":22635},{"description":"Write data build dirty tracking information","duration":73},{"description":"Postprocess built player","duration":527933},{"description":"Call Post-Process callbacks","duration":105}],"duration":580266}
-Serialization during BuildPlayer: 27023.36 ms / 263561.6 KB (read 225.98 ms / 219964.2 KB, write 26797.38 ms / 43597.4 KB)
+##utp:{"success":true,"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1798901851296,"processId":3327,"steps":[{"description":"Call PrepareForBuild callbacks","duration":1},{"description":"Call internal build started callbacks","duration":0},{"description":"Preprocess Player","duration":1364},{"description":"Save scenes before build","duration":0},{"description":"Prepare For Build","duration":2276},{"description":"ProducePlayerScriptAssemblies","duration":13755},{"description":"Verify Build setup","duration":42},{"description":"Prepare assets for target platform","duration":0},{"description":"Prepare splash screen","duration":1852},{"description":"Build scripts DLLs","duration":8},{"description":"Building scenes","duration":77},{"description":"Build GlobalGameManagers file","duration":364},{"description":"Writing asset files","duration":3040},{"description":"Building Resources/unity_builtin_extra","duration":18203},{"description":"Write data build dirty tracking information","duration":55},{"description":"Postprocess built player","duration":444140},{"description":"Call Post-Process callbacks","duration":97}],"duration":485274}
+Serialization during BuildPlayer: 21759.76 ms / 263561.6 KB (read 547.67 ms / 219964.2 KB, write 21212.09 ms / 43597.4 KB)
 [RWS] Android build result: Succeeded, errors: 0, output: /home/runner/work/RealStrike/RealStrike/Builds/Android/RWShooter.apk
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
@@ -391,7 +392,7 @@ Batchmode quit successfully invoked - shutting down!
 Starting: /opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/OpenJDK/bin/java -classpath "/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/Tools/gradle/lib/gradle-launcher-9.3.1.jar" org.gradle.launcher.GradleMain "-Dorg.gradle.jvmargs=-Xmx4096m" "--stop" 
 WorkingDir: 
 Build log was saved at '/home/runner/work/RealStrike/RealStrike/build/outputs/logs/unity---stop-build.log'
-Killing ADB server in 0.05256 seconds.
+Killing ADB server in 0.130832 seconds.
 AcceleratorClientConnectionCallback - disconnected - :0
 Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
 Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: '1bc40d8306b38fc18799ec71d8a2b3ff') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7ecf74e7ab12366893a691f380c0935e DependenciesID=a9be9ac36e9f2c3912bee6cd7108810e StaticDependenciesID=b04758f9fab1315e436dd90cd20d2153 
@@ -402,8 +403,7 @@ Imported 'GUID: c33765148919746ecbe8e10cceb19107' -> (Import Result ID: '604b94c
 The following asset(s) located in immutable packages were unexpectedly altered. Making changes to immutable packages isn't recommended because the changes can be lost without any warning during Package Manager operations.
   Packages/com.unity.xr.arcore/Tests/Editor/Assets/TestReferenceImageLibrary.asset
   Packages/com.unity.xr.arkit/Tests/Editor/Assets/TestReferenceImageLibrary.asset
-Refreshing native plugins compatible for Editor in 2.29 ms, found 2 plugins.
-Asset Pipeline Refresh (id=72ede78acb709e31a80f605c04aef840): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=53ce74e023891f83f943da88b9d07642): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
 [Physics::Module] Cleanup current backend.
 [Physics::Module] Id: 0xf2b8ea05
 Input System module state changed to: ShutdownInProgress.
