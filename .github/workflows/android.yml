@@ -81,11 +81,22 @@ jobs:
 
       - name: Install MediaPipe Unity plugin
         run: |
-          curl -fL --retry 3 -o /tmp/MediaPipeUnity.unitypackage "https://github.com/homuler/MediaPipeUnityPlugin/releases/download/v0.16.3/MediaPipeUnity.0.16.3.unitypackage"
-          ls -la /tmp/MediaPipeUnity.unitypackage
-          xvfb-run -a "$UNITY_DIR/editors/${{ env.UNITY_VERSION }}/Editor/Unity" -batchmode -nographics -quit -projectPath "$PWD" -importPackage /tmp/MediaPipeUnity.unitypackage -logFile /tmp/import.log || echo "import returned $?"
-          tail -n 40 /tmp/import.log > import-log-tail.txt 2>/dev/null || true
-          ls Assets/MediaPipeUnity 2>/dev/null | head -30 || true
+          set -e
+          curl -fL --retry 3 -o /tmp/mediapipe.tgz "https://github.com/homuler/MediaPipeUnityPlugin/releases/download/v0.16.3/com.github.homuler.mediapipe-0.16.3.tgz"
+          ls -la /tmp/mediapipe.tgz
+          mkdir -p Packages/com.github.homuler.mediapipe
+          tar -xzf /tmp/mediapipe.tgz -C Packages/com.github.homuler.mediapipe --strip-components=1
+          rm -rf Packages/com.github.homuler.mediapipe/Samples~ Packages/com.github.homuler.mediapipe/Samples~.meta Packages/com.github.homuler.mediapipe/Tests Packages/com.github.homuler.mediapipe/Tests.meta
+          echo "=== plugin top ==="
+          ls -la Packages/com.github.homuler.mediapipe
+          du -sh Packages/com.github.homuler.mediapipe
+          echo "=== plugin binaries ==="
+          find Packages/com.github.homuler.mediapipe -type f \( -name "*.so" -o -name "*.aar" -o -name "*.dll" -o -name "*.bundle" \) -printf "%10s %p\n" | sort -nr | head -40
+          echo "=== plugin runtime dirs ==="
+          find Packages/com.github.homuler.mediapipe/Runtime -maxdepth 4 -type d | head -40
+          test -f Packages/com.github.homuler.mediapipe/package.json
+          test -f Packages/com.github.homuler.mediapipe/Runtime/Mediapipe.Runtime.asmdef
+          echo "native-so-count: $(find Packages/com.github.homuler.mediapipe -name '*.so' | wc -l)"
 
       - name: Build Android
         run: |
