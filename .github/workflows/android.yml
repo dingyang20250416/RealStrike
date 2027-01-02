@@ -104,6 +104,18 @@ jobs:
           git commit -m "build log" || true
           git push || true
 
+      - name: Publish APK to apk-output branch
+        if: success()
+        run: |
+          mkdir -p dist
+          cp Builds/Android/RWShooter.apk dist/RWShooter.apk
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -B apk-output
+          git add -f dist/RWShooter.apk
+          git commit -m "Add built APK" || true
+          git push -f origin apk-output
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         if: always()
