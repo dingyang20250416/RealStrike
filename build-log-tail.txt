@@ -1,33 +1,32 @@
 === unity dir ===
 total 403140
-drwxr-xr-x+  4 packer packer      4096 Jan  2 09:56 .
-drwxr-xr-x+  3 root   root        4096 Jan  2 09:56 ..
-drwxr-xr-x+  2 packer packer      4096 Jan  2 09:56 BugReporter
-drwxr-xr-x+ 16 packer packer      4096 Jan  2 09:54 Data
--rwxr-xr-x+  1 packer packer 123765416 Jan  2 09:56 Unity
--rwxr-xr-x+  1 packer packer  27961488 Jan  2 09:56 Unity_s.debug
--rwxr-xr-x+  1 packer packer    564176 Jan  2 09:56 etccompress.so
--rw-r--r--+  1 packer packer 211641976 Jan  2 09:56 libRL.so
--rwxr-xr-x+  1 packer packer    597408 Jan  2 09:56 libRadeonRays.so
--rwxr-xr-x+  1 packer packer    597408 Jan  2 09:56 libRadeonRays.so.2.0
--rwxr-xr-x+  1 packer packer   1095672 Jan  2 09:53 libcompress_bc7e.so
--rw-r--r--+  1 packer packer  17366264 Jan  2 09:56 libembree.so
--rw-r--r--+  1 packer packer   7368416 Jan  2 09:56 libfreeimage-3.18.0.so
--rwxr-xr-x+  1 packer packer   1775312 Jan  2 09:56 libispc_texcomp.so
--rwxrwxr-x+  1 packer packer    136880 Jan  2 09:56 libratify.so
--rwxrwxr-x+  1 packer packer     25832 Jan  2 09:56 libratify_s.debug
--rwxr-xr-x+  1 packer packer   7285360 Jan  2 09:56 libre2.so
--rwxr-xr-x+  1 packer packer   7285360 Jan  2 09:56 libre2.so.0
--rw-r--r--+  1 packer packer        20 Jan  2 09:56 libtbb.so
--rwxr-xr-x+  1 packer packer   2590528 Jan  2 09:56 libtbb.so.2
--rw-r--r--+  1 packer packer        26 Jan  2 09:56 libtbbmalloc.so
--rwxr-xr-x+  1 packer packer    879008 Jan  2 09:56 libtbbmalloc.so.2
--rwxr-xr-x+  1 packer packer   1693048 Jan  2 09:56 libumbraoptimizer64.so
--rwxr-xr-x+  1 packer packer    130096 Jan  2 09:56 s3tcompress.so
+drwxr-xr-x+  4 packer packer      4096 Jan  2 11:38 .
+drwxr-xr-x+  3 root   root        4096 Jan  2 11:38 ..
+drwxr-xr-x+  2 packer packer      4096 Jan  2 11:38 BugReporter
+drwxr-xr-x+ 16 packer packer      4096 Jan  2 11:35 Data
+-rwxr-xr-x+  1 packer packer 123765416 Jan  2 11:38 Unity
+-rwxr-xr-x+  1 packer packer  27961488 Jan  2 11:38 Unity_s.debug
+-rwxr-xr-x+  1 packer packer    564176 Jan  2 11:38 etccompress.so
+-rw-r--r--+  1 packer packer 211641976 Jan  2 11:38 libRL.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  2 11:38 libRadeonRays.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  2 11:38 libRadeonRays.so.2.0
+-rwxr-xr-x+  1 packer packer   1095672 Jan  2 11:34 libcompress_bc7e.so
+-rw-r--r--+  1 packer packer  17366264 Jan  2 11:38 libembree.so
+-rw-r--r--+  1 packer packer   7368416 Jan  2 11:38 libfreeimage-3.18.0.so
+-rwxr-xr-x+  1 packer packer   1775312 Jan  2 11:38 libispc_texcomp.so
+-rwxrwxr-x+  1 packer packer    136880 Jan  2 11:38 libratify.so
+-rwxrwxr-x+  1 packer packer     25832 Jan  2 11:38 libratify_s.debug
+-rwxr-xr-x+  1 packer packer   7285360 Jan  2 11:38 libre2.so
+-rwxr-xr-x+  1 packer packer   7285360 Jan  2 11:38 libre2.so.0
+-rw-r--r--+  1 packer packer        20 Jan  2 11:38 libtbb.so
+-rwxr-xr-x+  1 packer packer   2590528 Jan  2 11:38 libtbb.so.2
+-rw-r--r--+  1 packer packer        26 Jan  2 11:38 libtbbmalloc.so
+-rwxr-xr-x+  1 packer packer    879008 Jan  2 11:38 libtbbmalloc.so.2
+-rwxr-xr-x+  1 packer packer   1693048 Jan  2 11:38 libumbraoptimizer64.so
+-rwxr-xr-x+  1 packer packer    130096 Jan  2 11:38 s3tcompress.so
 === build start ===
 unity exit code: 0
 === unity log ===
- 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Utilities/TypeTable.cs
  0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Utilities/TypeHelpers.cs
  0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Utilities/Substring.cs
  0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Utilities/SavedState.cs
@@ -275,6 +274,7 @@ unity exit code: 0
  0.1 kb	 0.0% Assets/Scripts/Combat/WeaponDefinition.cs
  0.1 kb	 0.0% Assets/Scripts/Combat/ShotController.cs
  0.1 kb	 0.0% Assets/Scripts/Combat/DamageCalculator.cs
+ 0.1 kb	 0.0% Assets/Scripts/Camera/CameraFallback.cs
  0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/XROrigin.cs
  0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/GuidUtil.cs
  0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/RcoApi.cs
@@ -357,26 +357,26 @@ unity exit code: 0
  0.0 kb	 0.0% Assets/XR/Loaders/ARCoreLoader.asset
 -------------------------------------------------------------------------------
 Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 38 unused Assets / (0.9 MB). Loaded Objects now: 3448.
-Memory consumption went from 223.5 MB to 222.6 MB.
-Total: 36.598272 ms (FindLiveObjects: 0.421827 ms CreateObjectMapping: 0.131274 ms MarkObjects: 35.408755 ms  DeleteObjects: 0.417989 ms)
+Unloading 38 unused Assets / (0.9 MB). Loaded Objects now: 3449.
+Memory consumption went from 223.7 MB to 222.8 MB.
+Total: 19.401376 ms (FindLiveObjects: 0.370301 ms CreateObjectMapping: 0.127368 ms MarkObjects: 18.366356 ms  DeleteObjects: 0.344983 ms)
 
 Build Finished, Result: Success.
 Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            25.190 ms
-	Integration:            18.828 ms
-	Integration of assets:  0.029 ms
-	Thread Wait Time:       -0.007 ms
-	Total Operation Time:   44.040 ms
-Unloading 0 unused Assets / (0 B). Loaded Objects now: 3455.
-Memory consumption went from 219.6 MB to 219.6 MB.
-Total: 34.711174 ms (FindLiveObjects: 0.430182 ms CreateObjectMapping: 0.101640 ms MarkObjects: 33.946990 ms  DeleteObjects: 0.019266 ms)
+	Deserialize:            18.052 ms
+	Integration:            13.609 ms
+	Integration of assets:  0.021 ms
+	Thread Wait Time:       -0.001 ms
+	Total Operation Time:   31.682 ms
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 3456.
+Memory consumption went from 219.8 MB to 219.8 MB.
+Total: 16.094026 ms (FindLiveObjects: 0.304709 ms CreateObjectMapping: 0.057368 ms MarkObjects: 15.529863 ms  DeleteObjects: 0.013715 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
-##utp:{"success":true,"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1798884635180,"processId":3917,"steps":[{"description":"Call PrepareForBuild callbacks","duration":1},{"description":"Call internal build started callbacks","duration":0},{"description":"Preprocess Player","duration":1635},{"description":"Save scenes before build","duration":0},{"description":"Prepare For Build","duration":3249},{"description":"ProducePlayerScriptAssemblies","duration":14591},{"description":"Verify Build setup","duration":51},{"description":"Prepare assets for target platform","duration":0},{"description":"Prepare splash screen","duration":2330},{"description":"Build scripts DLLs","duration":20},{"description":"Building scenes","duration":79},{"description":"Build GlobalGameManagers file","duration":201},{"description":"Writing asset files","duration":4042},{"description":"Building Resources/unity_builtin_extra","duration":23922},{"description":"Write data build dirty tracking information","duration":62},{"description":"Postprocess built player","duration":473603},{"description":"Call Post-Process callbacks","duration":142}],"duration":523928}
-Serialization during BuildPlayer: 28132.85 ms / 263326.4 KB (read 222.46 ms / 219964.2 KB, write 27910.39 ms / 43362.2 KB)
+##utp:{"success":true,"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1798890717382,"processId":3531,"steps":[{"description":"Call PrepareForBuild callbacks","duration":2},{"description":"Call internal build started callbacks","duration":0},{"description":"Preprocess Player","duration":1677},{"description":"Save scenes before build","duration":0},{"description":"Prepare For Build","duration":3134},{"description":"ProducePlayerScriptAssemblies","duration":13601},{"description":"Verify Build setup","duration":56},{"description":"Prepare assets for target platform","duration":0},{"description":"Prepare splash screen","duration":2388},{"description":"Build scripts DLLs","duration":16},{"description":"Building scenes","duration":74},{"description":"Build GlobalGameManagers file","duration":262},{"description":"Writing asset files","duration":4159},{"description":"Building Resources/unity_builtin_extra","duration":22473},{"description":"Write data build dirty tracking information","duration":55},{"description":"Postprocess built player","duration":482784},{"description":"Call Post-Process callbacks","duration":110}],"duration":530791}
+Serialization during BuildPlayer: 26843.12 ms / 263374.6 KB (read 259.72 ms / 219964.2 KB, write 26583.39 ms / 43410.4 KB)
 [RWS] Android build result: Succeeded, errors: 0, output: /home/runner/work/RealStrike/RealStrike/Builds/Android/RWShooter.apk
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
@@ -392,7 +392,7 @@ Batchmode quit successfully invoked - shutting down!
 Starting: /opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/OpenJDK/bin/java -classpath "/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/Tools/gradle/lib/gradle-launcher-9.3.1.jar" org.gradle.launcher.GradleMain "-Dorg.gradle.jvmargs=-Xmx4096m" "--stop" 
 WorkingDir: 
 Build log was saved at '/home/runner/work/RealStrike/RealStrike/build/outputs/logs/unity---stop-build.log'
-Killing ADB server in 0.088578 seconds.
+Killing ADB server in 0.060598 seconds.
 AcceleratorClientConnectionCallback - disconnected - :0
 Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
 Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: 'f08b65c889b1f7da6e46903d7501d4fa') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7ecf74e7ab12366893a691f380c0935e DependenciesID=3de00c3af356b310d2ff597dba24d429 StaticDependenciesID=831b6cb26bdb1caf2999a31d42c1e418 
@@ -403,7 +403,7 @@ Imported 'GUID: c33765148919746ecbe8e10cceb19107' -> (Import Result ID: '604b94c
 The following asset(s) located in immutable packages were unexpectedly altered. Making changes to immutable packages isn't recommended because the changes can be lost without any warning during Package Manager operations.
   Packages/com.unity.xr.arcore/Tests/Editor/Assets/TestReferenceImageLibrary.asset
   Packages/com.unity.xr.arkit/Tests/Editor/Assets/TestReferenceImageLibrary.asset
-Asset Pipeline Refresh (id=0e3fa30d5eef93b95a5212aa0f8b2a54): Total: 0.030 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=00f804d897b9f81cfa2f9be5a720cccc): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
 [Physics::Module] Cleanup current backend.
 [Physics::Module] Id: 0xf2b8ea05
 Input System module state changed to: ShutdownInProgress.
