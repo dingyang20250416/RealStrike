@@ -1,434 +1,432 @@
 === unity dir ===
 total 403140
-drwxr-xr-x+  4 packer packer      4096 Jan  2 12:44 .
-drwxr-xr-x+  3 root   root        4096 Jan  2 12:44 ..
-drwxr-xr-x+  2 packer packer      4096 Jan  2 12:44 BugReporter
-drwxr-xr-x+ 16 packer packer      4096 Jan  2 12:42 Data
--rwxr-xr-x+  1 packer packer 123765416 Jan  2 12:44 Unity
--rwxr-xr-x+  1 packer packer  27961488 Jan  2 12:44 Unity_s.debug
--rwxr-xr-x+  1 packer packer    564176 Jan  2 12:44 etccompress.so
--rw-r--r--+  1 packer packer 211641976 Jan  2 12:44 libRL.so
--rwxr-xr-x+  1 packer packer    597408 Jan  2 12:44 libRadeonRays.so
--rwxr-xr-x+  1 packer packer    597408 Jan  2 12:44 libRadeonRays.so.2.0
--rwxr-xr-x+  1 packer packer   1095672 Jan  2 12:41 libcompress_bc7e.so
--rw-r--r--+  1 packer packer  17366264 Jan  2 12:44 libembree.so
--rw-r--r--+  1 packer packer   7368416 Jan  2 12:44 libfreeimage-3.18.0.so
--rwxr-xr-x+  1 packer packer   1775312 Jan  2 12:44 libispc_texcomp.so
--rwxrwxr-x+  1 packer packer    136880 Jan  2 12:44 libratify.so
--rwxrwxr-x+  1 packer packer     25832 Jan  2 12:44 libratify_s.debug
--rwxr-xr-x+  1 packer packer   7285360 Jan  2 12:44 libre2.so
--rwxr-xr-x+  1 packer packer   7285360 Jan  2 12:44 libre2.so.0
--rw-r--r--+  1 packer packer        20 Jan  2 12:44 libtbb.so
--rwxr-xr-x+  1 packer packer   2590528 Jan  2 12:44 libtbb.so.2
--rw-r--r--+  1 packer packer        26 Jan  2 12:44 libtbbmalloc.so
--rwxr-xr-x+  1 packer packer    879008 Jan  2 12:44 libtbbmalloc.so.2
--rwxr-xr-x+  1 packer packer   1693048 Jan  2 12:44 libumbraoptimizer64.so
--rwxr-xr-x+  1 packer packer    130096 Jan  2 12:44 s3tcompress.so
+drwxr-xr-x+  4 packer packer      4096 Jan  2 13:32 .
+drwxr-xr-x+  3 root   root        4096 Jan  2 13:32 ..
+drwxr-xr-x+  2 packer packer      4096 Jan  2 13:32 BugReporter
+drwxr-xr-x+ 16 packer packer      4096 Jan  2 13:30 Data
+-rwxr-xr-x+  1 packer packer 123765416 Jan  2 13:32 Unity
+-rwxr-xr-x+  1 packer packer  27961488 Jan  2 13:32 Unity_s.debug
+-rwxr-xr-x+  1 packer packer    564176 Jan  2 13:32 etccompress.so
+-rw-r--r--+  1 packer packer 211641976 Jan  2 13:32 libRL.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  2 13:32 libRadeonRays.so
+-rwxr-xr-x+  1 packer packer    597408 Jan  2 13:32 libRadeonRays.so.2.0
+-rwxr-xr-x+  1 packer packer   1095672 Jan  2 13:29 libcompress_bc7e.so
+-rw-r--r--+  1 packer packer  17366264 Jan  2 13:32 libembree.so
+-rw-r--r--+  1 packer packer   7368416 Jan  2 13:32 libfreeimage-3.18.0.so
+-rwxr-xr-x+  1 packer packer   1775312 Jan  2 13:32 libispc_texcomp.so
+-rwxrwxr-x+  1 packer packer    136880 Jan  2 13:32 libratify.so
+-rwxrwxr-x+  1 packer packer     25832 Jan  2 13:32 libratify_s.debug
+-rwxr-xr-x+  1 packer packer   7285360 Jan  2 13:32 libre2.so
+-rwxr-xr-x+  1 packer packer   7285360 Jan  2 13:32 libre2.so.0
+-rw-r--r--+  1 packer packer        20 Jan  2 13:32 libtbb.so
+-rwxr-xr-x+  1 packer packer   2590528 Jan  2 13:32 libtbb.so.2
+-rw-r--r--+  1 packer packer        26 Jan  2 13:32 libtbbmalloc.so
+-rwxr-xr-x+  1 packer packer    879008 Jan  2 13:32 libtbbmalloc.so.2
+-rwxr-xr-x+  1 packer packer   1693048 Jan  2 13:32 libumbraoptimizer64.so
+-rwxr-xr-x+  1 packer packer    130096 Jan  2 13:32 s3tcompress.so
 === build start ===
-
-Aborting batchmode due to failure:
-Scripts have compiler errors.
-
-unity exit code: 1
+unity exit code: 0
 === unity log ===
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Runtime.CompilerServices.Unsafe.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Security.Cryptography.ProtectedData.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Text.Encodings.Web.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/ref/System.Text.Json.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/Bootstrap/Unity.Scripting.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AcceleratorClientModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AccessibilityModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AdaptivePerformanceModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AnimationWindowModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.AssetComplianceModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.BuildAnalysisModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.BuildProfileModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.BurstModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ClothModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ContentLoadModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreBusinessMetricsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.DeviceSimulatorModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.DiagnosticsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.EditorToolbarModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.EmbreeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GenericRemoteModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphToolkitModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphViewModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphicsStateCollectionSerializerModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridAndSnapModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.HierarchyModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.JobsProfilerModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.LightingModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.LocalizationRuntimeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.MathematicsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.MediaModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.MultiplayerModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.Physics2DModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PhysicsCore2DModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PhysicsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PlayModeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PresetsUIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ProjectAuditorModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.PropertiesModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.QuickInstallModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.QuickSearchModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SafeModeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneTemplateModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneViewModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderBuildSettingsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderCompilationModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderPreprocessorModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SketchUpModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SmartStringsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteMaskModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteShapeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.TerrainModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreFontEngineModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreTextEngineModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextRenderingModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.TilemapModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.TimelineFoundationModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.TreeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.U2DModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIAutomationModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIBuilderModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsSamplesModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIToolkitAuthoringModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.UmbraModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.UnityConnectModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.VFXModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.VectorGraphicsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.VideoModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.XRModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEditor.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AndroidJNIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AnimationModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AssetBundleModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.BurstModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ContentLoadModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.DSPGraphModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.GIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.GameCenterModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.GraphicsStateCollectionSerializerModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.GridModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.HierarchyCoreModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.HotReloadModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.IdentifiersModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ImageConversionModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputForUIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputLegacyModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.InsightsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.LocalizationModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ManagedKernelModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.MarshallingModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.MathematicsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.MultiplayerModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ParticleSystemModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsBackendPhysXModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.PropertiesModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.RenderAs2DModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ScreenCaptureModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ScriptingModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.ShaderVariantAnalyticsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.StreamingModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.SubsystemsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TLSModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreFontEngineModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreTextEngineModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.U2DRuntimeModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UICommonModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIElementsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsCommonModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConsentModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityCurlModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAssetBundleModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAudioModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestTextureModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.VFXModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.XRModule.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/Managed/UnityEngine/UnityEngine.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Core.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Data.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Drawing.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.IO.Compression.FileSystem.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Net.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Numerics.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Runtime.Serialization.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ServiceModel.Web.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Transactions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Web.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Windows.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Linq.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Serialization.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/mscorlib.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/Microsoft.Win32.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.AppContext.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Buffers.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Concurrent.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.NonGeneric.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Specialized.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.EventBasedAsync.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.TypeConverter.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Console.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Data.Common.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Contracts.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Debug.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.FileVersionInfo.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Process.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.StackTrace.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TextWriterTraceListener.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tools.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TraceSource.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tracing.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Drawing.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Dynamic.Runtime.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Calendars.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.ZipFile.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.DriveInfo.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Watcher.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.IsolatedStorage.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.MemoryMappedFiles.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Pipes.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.UnmanagedMemoryStream.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Expressions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Parallel.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Queryable.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Memory.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Http.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NameResolution.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NetworkInformation.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Ping.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Requests.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Security.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Sockets.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebHeaderCollection.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.Client.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Numerics.Vectors.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ObjectModel.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.DispatchProxy.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.ILGeneration.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.Lightweight.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Reader.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.ResourceManager.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Writer.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.CompilerServices.VisualC.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Handles.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.RuntimeInformation.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Numerics.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Formatters.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Json.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Xml.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Claims.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Algorithms.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Csp.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Encoding.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Primitives.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.X509Certificates.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Principal.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.SecureString.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.RegularExpressions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Overlapped.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Extensions.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Parallel.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Thread.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.ThreadPool.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Timer.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ValueTuple.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.ReaderWriter.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XDocument.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.XDocument.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlDocument.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlSerializer.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/NetStandard/ref/2.1.0/netstandard.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/Unity.Android.Gradle.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/Unity.Android.Types.dll"
--r:"/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/Variations/il2cpp/Managed/UnityEngine.UnityDataModule.dll"
--r:"Library/PackageCache/com.unity.ext.nunit@34629c509049/net472/unity-custom/nunit.framework.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.2D.Sprite.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.EditorCoroutines.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.InputSystem.ForUI.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.InputSystem.ForUI.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.InputSystem.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.InternalAPIEngineBridge.004.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.Mathematics.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.TextMeshPro.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.TextMeshPro.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.VisualStudio.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARAnalytics.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARCore.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARCore.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARFoundation.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARFoundation.InternalUtils.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARFoundation.InternalUtils.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARFoundation.VisualScripting.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARFoundation.VisualScripting.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARFoundation.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARKit.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARKit.FaceTracking.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARKit.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARSubsystems.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.ARSubsystems.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.CoreUtils.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.CoreUtils.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.Management.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.Management.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.Simulation.Editor.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/Unity.XR.Simulation.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.SpatialTracking.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.UI.Analytics.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.UI.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/UnityEditor.XR.LegacyInputHelpers.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/UnityEngine.SpatialTracking.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/UnityEngine.UI.ref.dll"
--r:"Library/Bee/artifacts/1300b0aE.dag/UnityEngine.XR.LegacyInputHelpers.ref.dll"
--analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Logging.Generators.dll"
--analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/analyzers/dotnet/roslyn4.4/cs/System.Text.Json.SourceGeneration.dll"
--analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.Analyzers/Unity.Analyzers.Common.dll"
--analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.Analyzers/Unity.Analyzers.LongLiving.dll"
--analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
--analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
--analyzer:"/opt/unity/editors/6000.7.1f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
-"Assets/Scripts/Audio/SfxPlayer.cs"
-"Assets/Scripts/Camera/AimZoom.cs"
-"Assets/Scripts/Camera/CameraFallback.cs"
-"Assets/Scripts/Camera/CameraFrameGrabber.cs"
-"Assets/Scripts/Combat/DamageCalculator.cs"
-"Assets/Scripts/Combat/HitValidator.cs"
-"Assets/Scripts/Combat/PhoneMatcher.cs"
-"Assets/Scripts/Combat/PlayerState.cs"
-"Assets/Scripts/Combat/SharedFrame.cs"
-"Assets/Scripts/Combat/ShotController.cs"
-"Assets/Scripts/Combat/WeaponDefinition.cs"
-"Assets/Scripts/Game/GameBootstrap.cs"
-"Assets/Scripts/Game/PlayerTracker.cs"
-"Assets/Scripts/Net/BleTransport.cs"
-"Assets/Scripts/Net/INetTransport.cs"
-"Assets/Scripts/Net/LanAddress.cs"
-"Assets/Scripts/Net/LanTransport.cs"
-"Assets/Scripts/Net/LocalRoomHost.cs"
-"Assets/Scripts/Net/NetMessages.cs"
-"Assets/Scripts/Net/WebSocketTransport.cs"
-"Assets/Scripts/Pose/Appearance.cs"
-"Assets/Scripts/Pose/MediaPipePoseProvider.cs"
-"Assets/Scripts/Pose/MockPoseProvider.cs"
-"Assets/Scripts/Pose/PhoneDetector.cs"
-"Assets/Scripts/Pose/PhoneTypes.cs"
-"Assets/Scripts/Pose/PoseHitTester.cs"
-"Assets/Scripts/Pose/PoseTypes.cs"
-"Assets/Scripts/UI/DragSlot.cs"
-"Assets/Scripts/UI/Ds.cs"
-"Assets/Scripts/UI/GunArt.cs"
-"Assets/Scripts/UI/HoldButton.cs"
-"Assets/Scripts/UI/HudController.cs"
-"Assets/Scripts/UI/IconFactory.cs"
-"Assets/Scripts/UI/LetterSpacing.cs"
-"Assets/Scripts/UI/LobbyController.Design.cs"
-"Assets/Scripts/UI/LobbyController.cs"
-"Assets/Scripts/UI/ZoomSlider.cs"
--langversion:9.0
-/unsafe+
-/deterministic
-/optimize+
-/debug:portable
-/nologo
-/RuntimeMetadataVersion:v4.0.30319
-/nowarn:0169
-/nowarn:0649
-/nowarn:0282
-/nowarn:1701
-/nowarn:1702
-/utf8output
-/preferreduilang:en-US
-/additionalfile:"Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.UnityAdditionalFile.txt"
-##### Custom Environment Variables
-DOTNET_HOST_PATH=/opt/unity/editors/6000.7.1f1/Editor/Data/DotNetSdk/dotnet
-DOTNET_MULTILEVEL_LOOKUP=0
-DOTNET_ROOT=/opt/unity/editors/6000.7.1f1/Editor/Data/DotNetSdk
-DOTNET_SYSTEM_GLOBALIZATION_USENLS=1
-##### ExitCode
-1
-##### Output
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,90): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(177,37): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(57,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,85): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(44,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-*** Tundra build failed (32.69 seconds), 419 items updated, 592 evaluated
-## Script Compilation Error for: Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll (+2 others)
-## CmdLine: "/opt/unity/editors/6000.7.1f1/Editor/Data/DotNetSdk/dotnet" exec "/opt/unity/editors/6000.7.1f1/Editor/Data/DotNetSdk/sdk/10.0.303/Roslyn/bincore/csc.dll" /nostdlib /noconfig /shared "@Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.rsp" "@Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.rsp2"
-## Output:
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,90): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(177,37): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(57,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,85): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(44,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Gpu/CopyCalculator.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/StreamHandler.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/StatusHandler.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/PacketFactory.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/Motion/OpticalFlowFieldData.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/ImageFileProperties.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/AffineTransformData.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/CalculatorProfile.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/CalculatorOptions.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Calculators/Core/GateCalculator.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/UnsafeNativeMethods.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/SafeNativeMethods.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Util/ResourceUtil_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Tasks/TaskRunner_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Tasks/Components/Containers_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GpuResources_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GpuResources_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GpuBufferFormat_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GlTextureBuffer_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Format/ImageFrame_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Calculator_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/CalculatorGraph_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeKeypoint.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GpuBufferFormat.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlCalculatorHelper.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/ValidatedGraphConfig.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Extension/ImageFormatExtension.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/MediaPipeException.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/InternalException.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/BadStatusException.cs
+ 0.1 kb	 0.0% Assets/Scripts/Pose/MediaPipePoseProvider.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARSubsystems/Utils/GuidUtil.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARSubsystems/Occlusion/XRFov.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARSubsystems/Markers/XRMarker.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARSubsystems/Faces/XRFace.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARSubsystems/Common/Textures/XRCpuImage/Api.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARSubsystems/Anchors/XRAnchor.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARFoundation/Planes/ARPlane.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARFoundation/Markers/ARMarker.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARFoundation/Faces/ARFace.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arfoundation/Runtime/ARFoundation/Anchors/ARAnchor.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMPro_EventManager.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_UpdateRegistery.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_UpdateManager.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_TextUtilities.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_TextProcessingCommon.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_SpriteCharacter.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_SpriteAnimator.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_SelectionCaret.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_ResourcesManager.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_MaterialManager.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_InputValidator.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_FontFeatureTable.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_DefaultControls.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_Compatibility.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_ColorGradient.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_CharacterInfo.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/ITextPreProcessor.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/FontFeatureCommonGPOS.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/InternalBridge/TMPHelpURL.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/PlayerInput/PlayerInput.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/PlayerInput/InputValue.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/InputSystem.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/InputManager.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Touchscreen.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Precompiled/FastMouse.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Precompiled/FastKeyboard.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/InputDevice.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Haptics/IHaptics.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Controls/InputControl.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Controls/CommonUsages.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Actions/InputBinding.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Actions/InputAction.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Editor/UITKAssetEditor/Commands/Commands.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Editor/Dialog.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/AssemblyInfo.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/ResourceManager.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/AsyncGlContext.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/PointAnnotation.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MaskAnnotation.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/LineAnnotation.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/LabelAnnotation.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/CircleAnnotation.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/Util.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/Rect.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/MotionModels.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/FlowPackager.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/BoxDetector.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/AudioDecoder.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GpuBuffer_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GpuBuffer_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GlTexture_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GlTexture_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GlContext_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/GlContext_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Timestamp_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Timestamp_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Packet_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Format/Matrix_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Format/ImageFrame_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/External/Stdlib_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/External/Protobuf_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/MpReturnCode.cs
+ 0.1 kb	 0.0% Assets/Scripts/Camera/CameraFrameGrabber.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.management/Runtime/XRLoader.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/UndoBlock.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/TextureUtils.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/MathUtility.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/HashCodeUtil.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/DebugDraw.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/Datums/IntDatum.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/BoundsUtils.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/NativeView.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/NativeObject.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/HashCodeUtil.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/Constants.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/ArSession.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/ArPrestoApi.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/ARCoreLoader.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/VertexModifiers/PositionAsUV1.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/VertexModifiers/IMeshModifier.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/VertexModifiers/BaseMeshEffect.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/StencilMaterial.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/RaycastReceiver.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/MaskableGraphic.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/MaskUtilities.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/LayoutUtility.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/LayoutRebuilder.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/LayoutElement.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/ILayoutElement.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/GridLayoutGroup.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRegistry.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/DefaultControls.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Culling/ClipperRegistry.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/EventSystem/UIBehaviour.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/EventSystem/InputModules/BaseInput.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/EventSystem/EventTrigger.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/EventSystem/EventSystem.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMPro_MeshUtilities.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_ShaderUtilities.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_RichTextTagsCommon.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_FontAssetCommon.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/XR/Devices/Oculus.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Core/TaskRunner.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Core/TaskOptions.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Core/BaseOptions.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/ToneModels.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/RegionFlow.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/BoxTracker.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Gpu/GlContextOptions.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/TimeSeriesHeader.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/Classification.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/Annotation/Rasterization.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Calculator.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Calculators/Util/PacketFrequency.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/Gl_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Packet_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Format/Rect_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Format/Image_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Framework/Format/Image_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/External/Glog_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/External/Absl_Unsafe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/External/Absl_Safe.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeLandmark.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeCategory.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlTextureInfo.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlTextureBuffer.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/CalculatorGraph.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/External/SerializedProto.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Extension/TaskExtension.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Extension/ListExtension.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/UniquePtrHandle.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/SharedPtrHandle.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/MpResourceHandle.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/DisposableObject.cs
+ 0.1 kb	 0.0% Assets/Scripts/Net/WebSocketTransport.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Animation/Tweening.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TextMeshProUGUI.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TextContainer.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_TextElement.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_SubMeshUI.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_StyleSheet.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_SpriteGlyph.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_SpriteAsset.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_InputField.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_FontAsset.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_Character.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/XR/Devices/GoogleVR.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Sensor.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Pointer.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Mouse.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Keyboard.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Joystick.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Gamepad.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Editor/DownloadableSample.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/GpuManager.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/Connection.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Processors/ClassifierOptions.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/Tracking.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/LabelMap.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Calculators/Util/Latency.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/NativeMethods/Gpu/Gl_Safe.cs
+ 0.1 kb	 0.0% Assets/Scripts/Combat/WeaponDefinition.cs
+ 0.1 kb	 0.0% Assets/Scripts/Combat/ShotController.cs
+ 0.1 kb	 0.0% Assets/Scripts/Combat/DamageCalculator.cs
+ 0.1 kb	 0.0% Assets/Scripts/Camera/CameraFallback.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/XROrigin.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.core-utils/Runtime/GuidUtil.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/RcoApi.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/ArString.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/ArConfig.cs
+ 0.1 kb	 0.0% Packages/com.unity.xr.arcore/Runtime/ARCoreApi.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Utility/VertexHelper.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/ToggleGroup.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/SpriteState.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Selectable.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Scrollbar.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/ScrollRect.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/RectMask2D.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Navigation.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/LayoutGroup.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/InputField.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/IMaskable.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/ColorBlock.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/XR/Devices/OpenVR.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/HID/HID.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Util/ResourceUtil.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/RenderData.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/CameraMotion.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Gpu/ScaleMode.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Gpu/GpuOrigin.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/MatrixData.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/LocationData.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/ImageFormat.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/Detection.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Calculators/Image/RotationMode.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeRect.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeMatrix.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/ImageArray.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GpuResources.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GpuBuffer.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlTexture.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlSyncPoint.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlContext.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Timestamp.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Packet/PacketMap.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Formats/ImageFrame.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/External/StdString.cs
+ 0.1 kb	 0.0% Assets/Scripts/UI/LobbyController.cs
+ 0.1 kb	 0.0% Assets/Scripts/UI/LetterSpacing.cs
+ 0.1 kb	 0.0% Assets/Scripts/UI/HudController.cs
+ 0.1 kb	 0.0% Assets/Scripts/Pose/PoseHitTester.cs
+ 0.1 kb	 0.0% Assets/Scripts/Pose/PhoneDetector.cs
+ 0.1 kb	 0.0% Assets/Scripts/Pose/MockPoseProvider.cs
+ 0.1 kb	 0.0% Assets/Scripts/Net/LocalRoomHost.cs
+ 0.1 kb	 0.0% Assets/Scripts/Net/INetTransport.cs
+ 0.1 kb	 0.0% Assets/Scripts/Game/PlayerTracker.cs
+ 0.1 kb	 0.0% Assets/Scripts/Game/GameBootstrap.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Culling/IClipRegion.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TextMeshPro.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_TextInfo.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_SubMesh.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_Style.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_Sprite.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_Settings.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_MeshInfo.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_LineInfo.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_Dropdown.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_Asset.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/FastAction.cs
+ 0.1 kb	 0.0% Packages/com.unity.inputsystem/InputSystem/Runtime/Devices/Pen.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/Arrow.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Tool/ValidateName.cs
+ 0.1 kb	 0.0% Assets/Scripts/Combat/SharedFrame.cs
+ 0.1 kb	 0.0% Assets/Scripts/Combat/PlayerState.cs
+ 0.1 kb	 0.0% Assets/Scripts/Combat/PhoneMatcher.cs
+ 0.1 kb	 0.0% Assets/Scripts/Combat/HitValidator.cs
+ 0.1 kb	 0.0% Assets/Scripts/Audio/SfxPlayer.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/VertexModifiers/Shadow.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/VertexModifiers/Outline.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Toggle.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Slider.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/SafeArea.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/RawImage.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Graphic.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/FontData.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Dropdown.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Culling/Clipping.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Util/Color.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/ObjectDetection/Anchor.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/Landmark.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/Annotation/Locus.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Logger.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Port/Status.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Packet.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Formats/Matrix.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Formats/Image.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/External/Protobuf.cs
+ 0.1 kb	 0.0% Assets/Scripts/UI/ZoomSlider.cs
+ 0.1 kb	 0.0% Assets/Scripts/UI/IconFactory.cs
+ 0.1 kb	 0.0% Assets/Scripts/UI/HoldButton.cs
+ 0.1 kb	 0.0% Assets/Scripts/Pose/Appearance.cs
+ 0.1 kb	 0.0% Assets/Scripts/Net/LanTransport.cs
+ 0.1 kb	 0.0% Assets/Scripts/Net/LanAddress.cs
+ 0.1 kb	 0.0% Assets/Scripts/Net/BleTransport.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/TMP/TMP_Text.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Tool/NameUtil.cs
+ 0.1 kb	 0.0% Assets/Scripts/Pose/PoseTypes.cs
+ 0.1 kb	 0.0% Assets/Scripts/Pose/PhoneTypes.cs
+ 0.1 kb	 0.0% Assets/Scripts/Net/NetMessages.cs
+ 0.1 kb	 0.0% Assets/Scripts/Camera/AimZoom.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Text.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Misc.cs
+ 0.1 kb	 0.0% Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Mask.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/Framework/Formats/Rect.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/Gl.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/Egl.cs
+ 0.1 kb	 0.0% Packages/com.github.homuler.mediapipe/Runtime/Scripts/External/Glog.cs
+ 0.1 kb	 0.0% Assets/Scripts/UI/GunArt.cs
+ 0.1 kb	 0.0% Assets/Scripts/UI/DragSlot.cs
+ 0.1 kb	 0.0% Assets/XR/Resources/ARCoreRuntimeSettings.asset
+ 0.1 kb	 0.0% Assets/Scripts/UI/Ds.cs
+ 0.0 kb	 0.0% Assets/XR/Loaders/ARCoreLoader.asset
+-------------------------------------------------------------------------------
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 45 unused Assets / (0.9 MB). Loaded Objects now: 3826.
+Memory consumption went from 231.8 MB to 230.9 MB.
+Total: 17.737301 ms (FindLiveObjects: 0.309909 ms CreateObjectMapping: 0.099306 ms MarkObjects: 16.810580 ms  DeleteObjects: 0.322923 ms)
 
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(137,90): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(177,37): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/MediaPipePoseProvider.cs(57,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,23): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(108,85): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-Assets/Scripts/Pose/PhoneDetector.cs(44,9): error CS0246: The type or namespace name 'Mediapipe' could not be found (are you missing a using directive or an assembly reference?)
-AssetDatabase: script compilation time: 34.986741s
-Total cache size 22877016
-Total cache size after purge 22877016, took 00:00:00.0268583
-Scripts have compiler errors.
-VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
-[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 1
+Build Finished, Result: Success.
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            32.124 ms
+	Integration:            11.486 ms
+	Integration of assets:  0.029 ms
+	Thread Wait Time:       0.001 ms
+	Total Operation Time:   43.640 ms
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 3833.
+Memory consumption went from 227.9 MB to 227.9 MB.
+Total: 15.659563 ms (FindLiveObjects: 0.319937 ms CreateObjectMapping: 0.111639 ms MarkObjects: 15.005001 ms  DeleteObjects: 0.013175 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+##utp:{"success":true,"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1798897650838,"processId":3970,"steps":[{"description":"Call PrepareForBuild callbacks","duration":1},{"description":"Call internal build started callbacks","duration":0},{"description":"Preprocess Player","duration":1660},{"description":"Save scenes before build","duration":1},{"description":"Prepare For Build","duration":2927},{"description":"ProducePlayerScriptAssemblies","duration":18073},{"description":"Verify Build setup","duration":48},{"description":"Prepare assets for target platform","duration":0},{"description":"Prepare splash screen","duration":2305},{"description":"Build scripts DLLs","duration":16},{"description":"Building scenes","duration":75},{"description":"Build GlobalGameManagers file","duration":209},{"description":"Writing asset files","duration":4205},{"description":"Building Resources/unity_builtin_extra","duration":22635},{"description":"Write data build dirty tracking information","duration":73},{"description":"Postprocess built player","duration":527933},{"description":"Call Post-Process callbacks","duration":105}],"duration":580266}
+Serialization during BuildPlayer: 27023.36 ms / 263561.6 KB (read 225.98 ms / 219964.2 KB, write 26797.38 ms / 43597.4 KB)
+[RWS] Android build result: Succeeded, errors: 0, output: /home/runner/work/RealStrike/RealStrike/Builds/Android/RWShooter.apk
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RWS.EditorTools.BuildTools:BuildAndroid () (at Assets/Scripts/Editor/BuildTools.cs:126)
+
+(Filename: Assets/Scripts/Editor/BuildTools.cs Line: 126)
+
+Batchmode quit successfully invoked - shutting down!
+Starting: /opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/OpenJDK/bin/java -classpath "/opt/unity/editors/6000.7.1f1/Editor/Data/PlaybackEngines/AndroidPlayer/Tools/gradle/lib/gradle-launcher-9.3.1.jar" org.gradle.launcher.GradleMain "-Dorg.gradle.jvmargs=-Xmx4096m" "--stop" 
+WorkingDir: 
+Build log was saved at '/home/runner/work/RealStrike/RealStrike/build/outputs/logs/unity---stop-build.log'
+Killing ADB server in 0.05256 seconds.
+AcceleratorClientConnectionCallback - disconnected - :0
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: '1bc40d8306b38fc18799ec71d8a2b3ff') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7ecf74e7ab12366893a691f380c0935e DependenciesID=a9be9ac36e9f2c3912bee6cd7108810e StaticDependenciesID=b04758f9fab1315e436dd90cd20d2153 
+Importing 'GUID: e140c899c3d924dff8f41e493d33d3a7 - Path: Packages/com.unity.xr.arkit/Tests/Editor/Assets/TestReferenceImageLibrary.asset' with importer (NativeFormatImporter)
+Imported 'GUID: e140c899c3d924dff8f41e493d33d3a7' -> (Import Result ID: '96a51f157a4d4d4d5df6c5495453fb82') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8489f72e4fc8405609c3da114949ece1 DependenciesID=56db269bc32d2c5bf8c5ff1634d2f5eb StaticDependenciesID=dd10abd27266be4cc0f1ffbded29a111 
+Importing 'GUID: c33765148919746ecbe8e10cceb19107 - Path: Packages/com.unity.xr.arcore/Tests/Editor/Assets/TestReferenceImageLibrary.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c33765148919746ecbe8e10cceb19107' -> (Import Result ID: '604b94c32d9c191bd89de999db20ac69') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=51fa3cf5e556c222bbf8b99f3784b6b8 DependenciesID=e987e96784450c1526ef8ecf44eda92b StaticDependenciesID=e4d12498a9272a8283b4b788b8f3a509 
+The following asset(s) located in immutable packages were unexpectedly altered. Making changes to immutable packages isn't recommended because the changes can be lost without any warning during Package Manager operations.
+  Packages/com.unity.xr.arcore/Tests/Editor/Assets/TestReferenceImageLibrary.asset
+  Packages/com.unity.xr.arkit/Tests/Editor/Assets/TestReferenceImageLibrary.asset
+Refreshing native plugins compatible for Editor in 2.29 ms, found 2 plugins.
+Asset Pipeline Refresh (id=72ede78acb709e31a80f605c04aef840): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-runner-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-runner channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+debugger-agent: Unable to listen on 37
+[Unity Package Manager (Upm)]
+Application terminated due to an uncaught exception:
+  Error: write EPIPE
+    at WriteWrap.onWriteComplete [as oncomplete] (node:internal/stream_base_commons:51:19) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
 === outputs ===
+Builds/Android/RWShooter.apk
+build/outputs/logs/unity---stop-build.log
