@@ -1,0 +1,34 @@
+name: Mirror APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout apk branch
+        uses: actions/checkout@v4
+        with:
+          ref: apk-single
+          sparse-checkout: |
+            dist
+          sparse-checkout-cone-mode: false
+
+      - name: Upload APK to file hosts
+        run: |
+          set +e
+          ls -la dist/RWShooter.apk
+          sha256sum dist/RWShooter.apk
+          echo "=== catbox ==="
+          curl -sS --max-time 900 -F "reqtype=fileupload" -F "fileToUpload=@dist/RWShooter.apk" https://catbox.moe/user/api.php; echo
+          echo "=== litterbox ==="
+          curl -sS --max-time 900 -F "reqtype=fileupload" -F "time=72h" -F "fileToUpload=@dist/RWShooter.apk" https://litterbox.catbox.moe/resources/internals/api.php; echo
+          echo "=== tmpfiles ==="
+          curl -sS --max-time 900 -F "file=@dist/RWShooter.apk" https://tmpfiles.org/api/v1/upload | head -c 800; echo
+          echo "=== 0x0 ==="
+          curl -sS --max-time 900 -F "file=@dist/RWShooter.apk" https://0x0.st; echo
+          echo "=== temp.sh ==="
+          curl -sS --max-time 900 -T dist/RWShooter.apk https://temp.sh/RWShooter.apk; echo
+          echo "=== done ==="
